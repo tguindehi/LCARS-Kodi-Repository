@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LCARS for Kodi 22 · Preview channel</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(16px,4vw,60px);max-width:1160px;color:#eee9ff;background:#07060d;font:17px/1.5 system-ui,sans-serif}
+header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,h1,h2,nav,b,figcaption{font-family:"Arial Narrow","Liberation Sans Narrow",sans-serif;font-weight:700;text-transform:uppercase}
+header,footer{color:#ffbf72;letter-spacing:.1em}
+header:before,footer:after{content:"";height:22px;flex:1;background:linear-gradient(90deg,#ad9de9 28%,transparent 28% 29%,#ef917e 29% 42%,transparent 42% 43%,#ffbf72 43%);border-radius:18px 0 0 18px}
+main{margin:24px 0 10px;border-left:clamp(10px,5vw,62px) solid #ad9de9;border-top:14px solid #ad9de9;border-radius:64px 0 0 0;padding:28px 0 8px clamp(16px,4vw,56px)}
+h1,h2{line-height:1;color:#ffbf72;margin:.25em 0}
+h1{font-size:clamp(32px,7vw,90px);letter-spacing:-.035em}
+h2{font-size:clamp(24px,3vw,34px)}
+a{color:#c3b9ff;text-underline-offset:.2em}
+nav{margin:26px 0 38px}
+nav a{background:#ad9de9;color:#13101b;text-decoration:none;border-radius:60px;padding:13px 24px}
+nav a:first-child{background:#ffbf72}
+a:hover,a:focus-visible{background:white;color:#080610;outline:3px solid #ed9476}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:24px 0 32px}
+figure{margin:0;position:relative}
+img{display:block;width:100%;height:auto}
+figcaption{position:absolute;left:42%;top:50%;transform:translate(-50%,-50%);font-size:clamp(12px,1.6vw,21px)}
+li{padding:5px 0 5px 8px}li::marker,b{color:#ffbf72}
+ol{padding-left:22px}p,ol{max-width:730px}
+small{display:block;color:#bbb4cd;margin:25px 0}footer{font-size:14px}
+@media(max-width:760px){section{grid-template-columns:1fr}figcaption{font-size:5vw}nav a{text-align:center;width:100%}}
+</style>
+<header>Preview · 0.90.0</header>
+<main>
+<h1>LCARS for Kodi 22</h1>
+<p>Choose from eleven console designs, horizontal or vertical navigation and live CPU and memory readouts. Start with the skin and add sounds, a stardate clock or a screensaver whenever you like.</p>
+<nav><a href="repository.lcars-kodi/repository.lcars-kodi-1.0.0.zip">Download repository ZIP</a><a href="SHA256SUMS">SHA-256 checksums</a></nav>
+<h2>Three new Home consoles</h2>
+<section aria-label="Console artwork">
+<figure><img src="klingon.png" alt=""><figcaption>Klingon</figcaption></figure>
+<figure><img src="romulan.png" alt=""><figcaption>Romulan</figcaption></figure>
+<figure><img src="vulcan.png" alt=""><figcaption>Vulcan</figcaption></figure>
+</section>
+<h2>Install on Kodi 22</h2>
+<ol>
+<li>Save the repository ZIP on your Kodi device. Keep it zipped.</li>
+<li>Open <b>Add-ons → Install from zip file</b> and choose the ZIP. If needed, enable unknown sources only for this step and restore the setting afterwards.</li>
+<li>Open <b>Install from repository → LCARS for Kodi Repository → Look and feel → Skin</b>. Select <b>LCARS for Kodi</b> and install it.</li>
+<li>Open <b>Configure skin → LCARS</b> to choose your console or switch back to Classic LCARS. To return to your previous skin, open <b>Settings → Interface → Skin</b>.</li>
+</ol>
+<p>This channel carries preview builds. For a manual installation, choose individual ZIPs from the <a href="https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.90.0">release files</a>.</p>
+<small>Independent fan project based on Confluence by Jezz_X and Team Kodi. Unaffiliated with Kodi and the owners of Star Trek. Original console art by LCARS contributors, CC BY-SA 4.0. <a href="https://github.com/tguindehi/LCARS-Kodi-Repository/">Source and credits</a></small>
+</main>
+<footer>LCARS · 090</footer>
+</html>

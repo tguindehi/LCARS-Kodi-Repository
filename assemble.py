@@ -1,0 +1,104 @@
+"""Assemble the static Kodi directory using only verified release files."""
+
+import hashlib
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+from urllib.request import urlopen
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parent
+BASE = "https://tguindehi.github.io/LCARS-Kodi-Repository/"
+REPO = "repository.lcars-kodi"
+IDS = {
+    REPO,
+    "skin.lcars-kodi",
+    "service.lcars.stardate",
+    "screensaver.lcars.console",
+    "resource.uisounds.lcars-kodi",
+}
+
+
+def digest(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def assemble(folder, output):
+    spec = json.loads((ROOT / "release.json").read_text(encoding="utf-8"))
+    if set(spec["packages"]) != IDS or not re.fullmatch(
+        r"v[0-9]+\.[0-9]+\.[0-9]+", spec["tag"]
+    ):
+        raise ValueError("Unexpected package set")
+    output.mkdir(exist_ok=False, parents=True)
+    collection = ET.Element("addons")
+    sums = []
+    for aid in sorted(IDS):
+        record = spec["packages"][aid]
+        version = record["version"]
+        if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+            raise ValueError("Invalid version")
+        package = f"{aid}-{version}.zip"
+        folder_out = output / aid
+        folder_out.mkdir()
+        path = folder_out / package
+        if folder is None:
+            url = f"https://github.com/tguindehi/LCARS-Kodi-Repository/releases/download/{spec['tag']}/{package}"
+            with urlopen(url, timeout=120) as response, path.open("xb") as target:
+                shutil.copyfileobj(response, target)
+        else:
+            shutil.copyfile(folder / package, path)
+        sha = digest(path.read_bytes())
+        if sha != record["sha256"]:
+            raise ValueError(f"Package mismatch {package}")
+        path.with_suffix(".zip.sha256").write_bytes(sha.encode())
+        sums.append(f"{sha}  {aid}/{package}")
+        with ZipFile(path) as archive:
+            if archive.testzip():
+                raise ValueError("Corrupt ZIP")
+            meta = ET.fromstring(archive.read(aid + "/addon.xml"))
+            if meta.get("id") != aid or meta.get("version") != version:
+                raise ValueError("Incorrect manifest")
+            for asset in meta.findall(".//assets/*"):
+                name = asset.text
+                if not re.fullmatch(
+                    r"(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9_-]+\.(?:jpg|png)", name
+                ):
+                    raise ValueError("Unexpected asset")
+                target = folder_out / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(archive.read(aid + "/" + name))
+            if aid == REPO:
+                for k, rel in (
+                    ("info", "addons.xml"),
+                    ("checksum", "addons.xml.sha256"),
+                    ("datadir", ""),
+                ):
+                    if meta.findtext(".//dir/" + k) != BASE + rel:
+                        raise ValueError("Wrong repository location")
+            if aid == "skin.lcars-kodi":
+                for theme in ("klingon", "romulan", "vulcan"):
+                    (output / (theme + ".png")).write_bytes(
+                        archive.read(
+                            f"{aid}/media/lcars/bridge/{theme}-band-display.png"
+                        )
+                    )
+            collection.append(meta)
+    ET.indent(collection)
+    raw = ET.tostring(collection, encoding="utf-8", xml_declaration=True) + b"\n"
+    (output / "addons.xml").write_bytes(raw)
+    (output / "addons.xml.sha256").write_bytes(digest(raw).encode())
+    (output / "SHA256SUMS").write_bytes(("\n".join(sums) + "\n").encode())
+    (output / ".nojekyll").write_bytes(b"")
+    for file in ("index.html", "release.json"):
+        shutil.copyfile(ROOT / file, output / file)
+    html = (output / "index.html").read_text(encoding="utf-8")
+    if REPO + "/" + REPO + "-" + spec["packages"][REPO]["version"] + ".zip" not in html:
+        raise ValueError("Installer link mismatch")
+    print(f"Verified {len(collection)} packages for {spec['tag']}")
+
+
+if __name__ == "__main__":
+    assemble(Path(sys.argv[1]) if len(sys.argv) > 1 else None, ROOT / "site")
