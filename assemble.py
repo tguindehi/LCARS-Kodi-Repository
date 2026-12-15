@@ -17,13 +17,27 @@ IDS = {
     REPO,
     "skin.lcars-kodi",
     "service.lcars.stardate",
+    "service.lcars.telemetry",
     "screensaver.lcars.console",
     "resource.uisounds.lcars-kodi",
 }
 
 
+GUIDES = {
+    "components-en.png": "2d71883a2b8c83d158af4ff228c7a411c9a74f4ff4a8f37797394a0c2ff5b720",
+    "components-de.png": "4c04c390590dbcfa9530fb6f56cf29eba50c03e3bcad5956c0804c316b0980a5",
+}
+
+
 def digest(b):
     return hashlib.sha256(b).hexdigest()
+
+
+def verify_installer_link(html, installer):
+    # Kodi expects the same filename in the link and its visible label.
+    link = f'<a href="{installer}">{installer}</a>'
+    if html.count(link) != 1:
+        raise ValueError("Installer link mismatch")
 
 
 def assemble(folder, output):
@@ -79,7 +93,19 @@ def assemble(folder, output):
                     if meta.findtext(".//dir/" + k) != BASE + rel:
                         raise ValueError("Wrong repository location")
             if aid == "skin.lcars-kodi":
-                for theme in ("klingon", "romulan", "vulcan"):
+                for theme in (
+                    "tng",
+                    "ops",
+                    "hybrid",
+                    "card",
+                    "borg",
+                    "klingon",
+                    "romulan",
+                    "vulcan",
+                    "tos",
+                    "voyager",
+                    "nx",
+                ):
                     (output / (theme + ".png")).write_bytes(
                         archive.read(
                             f"{aid}/media/lcars/bridge/{theme}-band-display.png"
@@ -94,9 +120,29 @@ def assemble(folder, output):
     (output / ".nojekyll").write_bytes(b"")
     for file in ("index.html", "release.json"):
         shutil.copyfile(ROOT / file, output / file)
+    # Kodi's HTTP browser recognises a relative href with the identical visible name.
+    installer = f"{REPO}-{spec['packages'][REPO]['version']}.zip"
+    shutil.copyfile(output / REPO / installer, output / installer)
     html = (output / "index.html").read_text(encoding="utf-8")
-    if REPO + "/" + REPO + "-" + spec["packages"][REPO]["version"] + ".zip" not in html:
-        raise ValueError("Installer link mismatch")
+    verify_installer_link(html, installer)
+    # After browsing this folder for a ZIP, Kodi may reuse its directory cache
+    # when opening the catalogue. Both files must appear under their real names.
+    for metadata in ("addons.xml", "addons.xml.sha256"):
+        if f'<a href="{metadata}">{metadata}</a>' not in html:
+            raise ValueError(f"Missing catalogue link for {metadata}")
+    for name, expected in GUIDES.items():
+        image = (ROOT / name).read_bytes()
+        if digest(image) != expected:
+            raise ValueError(f"Setup screenshot mismatch {name}")
+        (output / name).write_bytes(image)
+    if (
+        spec["tag"] != "v" + spec["packages"]["skin.lcars-kodi"]["version"]
+        or spec["tag"] not in html
+    ):
+        raise ValueError("Preview version mismatch")
+    referenced = set(re.findall(r'<img src="([^"]+)"', html))
+    if referenced != {file.name for file in output.glob("*.png")}:
+        raise ValueError("Console gallery mismatch")
     print(f"Verified {len(collection)} packages for {spec['tag']}")
 
 

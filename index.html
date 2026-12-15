@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LCARS for Kodi 22 · Preview channel</title>
+<title>LCARS for Kodi 21 and 22 · Preview channel</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0 auto;padding:clamp(16px,4vw,60px);max-width:1160px;color:#eee9ff;background:#07060d;font:17px/1.5 system-ui,sans-serif}
@@ -12,42 +12,101 @@ header,footer{color:#ffbf72;letter-spacing:.1em}
 header:before,footer:after{content:"";height:22px;flex:1;background:linear-gradient(90deg,#ad9de9 28%,transparent 28% 29%,#ef917e 29% 42%,transparent 42% 43%,#ffbf72 43%);border-radius:18px 0 0 18px}
 main{margin:24px 0 10px;border-left:clamp(10px,5vw,62px) solid #ad9de9;border-top:14px solid #ad9de9;border-radius:64px 0 0 0;padding:28px 0 8px clamp(16px,4vw,56px)}
 h1,h2{line-height:1;color:#ffbf72;margin:.25em 0}
-h1{font-size:clamp(32px,7vw,90px);letter-spacing:-.035em}
+h1{font-size:clamp(27px,7vw,90px);letter-spacing:-.035em;text-wrap:balance}
+.versions{font-weight:650;color:#c3b9ff;margin:0}
 h2{font-size:clamp(24px,3vw,34px)}
 a{color:#c3b9ff;text-underline-offset:.2em}
 nav{margin:26px 0 38px}
-nav a{background:#ad9de9;color:#13101b;text-decoration:none;border-radius:60px;padding:13px 24px}
-nav a:first-child{background:#ffbf72}
+nav a{max-width:100%;overflow-wrap:anywhere;text-transform:none;background:#ad9de9;color:#13101b;text-decoration:none;border-radius:60px;padding:13px 24px}
+nav .download a{background:#ffbf72}nav .download a:hover,nav .download a:focus-visible{background:white}
+nav .download,nav .download a{display:block;max-width:100%}
 a:hover,a:focus-visible{background:white;color:#080610;outline:3px solid #ed9476}
-section{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:24px 0 32px}
-figure{margin:0;position:relative}
+section{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin:24px 0 32px}
+figure{margin:0;padding-bottom:10px;border-bottom:1px solid #363148}figure:first-child{grid-column:1/-1}
 img{display:block;width:100%;height:auto}
-figcaption{position:absolute;left:42%;top:50%;transform:translate(-50%,-50%);font-size:clamp(12px,1.6vw,21px)}
+figcaption{display:block;margin:8px 0 0 0;color:#ffbf72;font-size:clamp(12px,1.6vw,21px)}
 li{padding:5px 0 5px 8px}li::marker,b{color:#ffbf72}
 ol{padding-left:22px}p,ol{max-width:730px}
 small{display:block;color:#bbb4cd;margin:25px 0}footer{font-size:14px}
-@media(max-width:760px){section{grid-template-columns:1fr}figcaption{font-size:5vw}nav a{text-align:center;width:100%}}
+@media(max-width:760px){body{font-size:16px;overflow-wrap:anywhere}main{padding-left:16px;border-left-width:12px}nav a{padding-inline:8px}section{grid-template-columns:1fr}figcaption{font-size:5vw}nav a,nav .download{text-align:center;width:100%}}
+.address{display:block;font:600 clamp(.83rem,2vw,1.12rem)/1.6 monospace;overflow-wrap:anywhere;color:#f2e8ff;user-select:all}
+.guide{max-width:860px;margin:1.5rem 0 3rem}
+.guide img{border:1px solid #625779}
+:target{scroll-margin-top:2rem}
 </style>
-<header>Preview · 0.90.0</header>
+<header>Preview · 0.330.0</header>
 <main>
-<h1>LCARS for Kodi 22</h1>
-<p>Choose from eleven console designs, horizontal or vertical navigation and live CPU and memory readouts. Start with the skin and add sounds, a stardate clock or a screensaver whenever you like.</p>
-<nav><a href="repository.lcars-kodi/repository.lcars-kodi-1.0.0.zip">Download repository ZIP</a><a href="SHA256SUMS">SHA-256 checksums</a></nav>
-<h2>Three new Home consoles</h2>
-<section aria-label="Console artwork">
-<figure><img src="klingon.png" alt=""><figcaption>Klingon</figcaption></figure>
-<figure><img src="romulan.png" alt=""><figcaption>Romulan</figcaption></figure>
-<figure><img src="vulcan.png" alt=""><figcaption>Vulcan</figcaption></figure>
-</section>
-<h2>Install on Kodi 22</h2>
+<h1>LCARS for Kodi</h1>
+<p class="versions">Kodi 21 Omega &nbsp;·&nbsp; Kodi 22 Piers</p>
+<p>New profiles start with the TNG sidebar, rotating schematics and detailed instruments. The console settles after two minutes. Your settings carry over when you upgrade.</p>
+<p>Choose from eleven console designs, horizontal or vertical navigation and live CPU and memory readouts. Start with the skin and add sounds, a stardate clock, telemetry or a screensaver whenever you like.</p>
+<p><a href="#de" lang="de">Zur deutschen Anleitung</a> · <a href="#gallery">Console gallery</a></p>
+<nav>
+<span class="download"><a href="repository.lcars-kodi-1.1.0.zip">repository.lcars-kodi-1.1.0.zip</a></span>
+<a href="SHA256SUMS">SHA-256 checksums</a></nav>
+<h2 id="en">Install in Kodi</h2>
 <ol>
-<li>Save the repository ZIP on your Kodi device. Keep it zipped.</li>
-<li>Open <b>Add-ons → Install from zip file</b> and choose the ZIP. If needed, enable unknown sources only for this step and restore the setting afterwards.</li>
-<li>Open <b>Install from repository → LCARS for Kodi Repository → Look and feel → Skin</b>. Select <b>LCARS for Kodi</b> and install it.</li>
-<li>Open <b>Configure skin → LCARS</b> to choose your console or switch back to Classic LCARS. To return to your previous skin, open <b>Settings → Interface → Skin</b>.</li>
+<li>In <b>Settings → File manager → Add source</b>, enter the address below including the final slash. Name it <b>LCARS</b>.
+<code class="address">https://tguindehi.github.io/LCARS-Kodi-Repository/</code>
+You can also download the repository ZIP above and leave it zipped.</li>
+<li>Open <b>Add-ons → Install from zip file</b>. Choose LCARS and select the repository ZIP or browse to the downloaded file. Enable unknown sources only if needed and restore the previous setting afterwards.</li>
+<li>Open <b>Install from repository → LCARS for Kodi Repository → Look and feel → Skin → LCARS for Kodi</b>. Choose Install. Kodi may list four optional add-ons. Confirm with OK to install the skin alone.</li>
+<li>Choose Yes to switch and confirm that you want to keep the skin. Return to Home. Tick any combination of components with OK and choose <b>Apply selection</b> or <b>Skip</b>. Kodi asks before each download and before replacing your sounds or screensaver.</li>
 </ol>
-<p>This channel carries preview builds. For a manual installation, choose individual ZIPs from the <a href="https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.90.0">release files</a>.</p>
+<figure class="guide"><img src="components-en.png" width="1280" height="720" alt="English setup showing three suggestions and Night Watch unchecked"><figcaption>Optional components · First visit to Home</figcaption></figure>
+<p>Use <b>Configure skin → LCARS → System and startup → Optional components</b> to return at any time. You can enable a disabled add-on here. To remove or disable one, use My add-ons. If a download stops, earlier installs remain. Refresh the repository and retry.</p>
+<p><b>Upgrading?</b> Keep your settings and use the existing channel. On Kodi 21, install repository ZIP 1.1.0 if you have 1.0.0. The setup window stays closed on existing profiles. A manual skin ZIP also works on its own. The setup window needs an enabled repository to find missing components.</p>
+<div lang="de">
+<h2 id="de">Installation in Kodi</h2>
+<p>Neue Profile starten mit der TNG-Seitenleiste, wechselnden technischen Zeichnungen und detaillierten Instrumenten. Nach zwei Minuten kommen die Anzeigen zur Ruhe. Beim Update bleiben deine Einstellungen erhalten.</p>
+<p>Die aktive Taste der Seitenleiste verbindet sich mit dem Rahmen. Wähle in den Einstellungen zur Startseite die Konsole während der Wiedergabe. Beim Fortsetzen gleitet die Pausenanzeige nach oben. Die Konsole bleibt beim Abdunkeln sichtbar.</p>
+<ol>
+<li>Öffne <b>Einstellungen → Dateimanager → Quelle hinzufügen</b>. Gib die Adresse mit dem letzten Schrägstrich ein und nenne die Quelle <b>LCARS</b>.
+<code class="address">https://tguindehi.github.io/LCARS-Kodi-Repository/</code>
+Du kannst die ZIP-Datei auch oben herunterladen. Lass sie gepackt.</li>
+<li>Wähle <b>Addons → Aus ZIP-Datei installieren</b>. Öffne LCARS oder den Download-Ordner und wähle die ZIP-Datei des Repositorys. Aktiviere unbekannte Quellen nur bei Bedarf und stelle danach die vorherige Einstellung wieder her.</li>
+<li>Wähle <b>Aus Repository installieren → LCARS for Kodi Repository → Aussehen und Verhalten → Skins → LCARS for Kodi</b> und dann Installieren. Kodi listet eventuell vier optionale Addons auf. Mit OK installierst du zunächst nur den Skin.</li>
+<li>Bestätige den Wechsel und behalte den Skin. Kehre ins Hauptmenü zurück. Markiere mit OK die gewünschten Komponenten und wähle <b>Auswahl anwenden</b> oder <b>Überspringen</b>. Kodi fragt vor jedem Download und vor dem Wechsel der Klänge oder des Bildschirmschoners nach.</li>
+</ol>
+<figure class="guide"><img src="components-de.png" width="1280" height="720" loading="lazy" alt="Deutsche Auswahl mit drei Vorschlägen und abgewähltem Night Watch"><figcaption>Optionale Komponenten · Erster Aufruf des Hauptmenüs</figcaption></figure>
+<p>Unter <b>Skin konfigurieren → LCARS → System und Start → Optionale Komponenten</b> kannst du die Auswahl erneut öffnen und deaktivierte Addons aktivieren. Zum Deaktivieren oder Entfernen öffne Meine Addons. Bei einem Abbruch bleiben bereits installierte Komponenten erhalten. Aktualisiere das Repository und versuche es erneut.</p>
+<p><b>Beim Update</b> bleiben die Einstellungen erhalten. Die Auswahl öffnet sich nur bei einer neuen Einrichtung. Unter Kodi 21 brauchst du das Repository 1.1.0, falls du noch 1.0.0 hast. Der Skin funktioniert auch allein. Um fehlende Komponenten zu finden, muss das Repository aktiviert sein.</p>
+</div>
+<p><a href="https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.330.0">Individual ZIP files · Einzelne ZIP-Dateien</a></p>
+<p><b>To roll back</b> save your LCARS setup and switch to another skin in Settings → Interface → Skin. Disable automatic updates for LCARS before installing an older compatible ZIP. Keep your settings if prompted. Kodi 21 requires LCARS 0.100.0 or later.</p>
+<h2>Using the console</h2>
+<p>The active sidebar key connects to the frame. Choose a console style for playback in the Home screen settings. The pause strip slides up on resume, and the console stays visible beneath the dimmer.</p>
+<p>Browse to another episode while a show plays. The LCARS Database footer identifies the playing episode while the right panel follows your selection. On Home, playback and recording show independent times and the player clears the shelf on either side.</p>
+<p>Scroll through the fixed LCARS Database selection. Press OK during playback to see the position, buffered video and time remaining. In the schematic viewer, choose a console to inspect the new power, receiver and archive drawings.</p>
+<p>In the season list, press Left and choose <strong>LCARS Database</strong>. Repeat in the episode list to keep the centred selection through both levels. In the schematic viewer, explore the new sky charts, signal processors and computer cores.</p>
+<p>Choose a <strong>Subspace array</strong> in the schematic viewer. Zoom in to inspect the hardware, then pan to see its locations or supporting views. Each console has its own assembly.</p>
+<p>In TNG, DS9 Federation, Hybrid and Voyager the outer frame stays in place when you switch between Home categories. The lower rails meet the shortcut divider and stop at the edges of the System panel.</p>
+<p>Choose LCARS Database in the video library for local IDs, season counts, watched totals and artwork. Press Right to highlight the scrollbar. On Home, amber identifies playback and red identifies a recording. TV figures remain visible during recordings with playback stopped.</p>
+<p>Under Alerts and sounds choose Red Alert to preview the recording and playback indicators. Choose separate red recording and amber playback chirps from Starship Chirps 0.5.0. Amber requires Play GUI sounds set to Always.</p>
+<p>Install LCARS Telemetry 0.7.2 for the series completion gauge, cached library totals and system details. Home can also display the weather already available to Kodi. Choose Detailed in Console instruments to keep the last readings on screen at idle. With playback stopped, highlight Videos for live processor bars, a dial and a short history of local readings. In Engineering → Sensor options choose a chart and dial independently. Hardware support varies by device.</p>
+<p>In Skin settings → LCARS, choose Motion and focus to adjust the idle delay. Under Schematics, open Schematics and rotation to choose a drawing or a custom cycle. Open Engineering for system readings and the optional telemetry service. During seekable video playback press Up from the controls to reach the timeline, then Down to return.</p>
+<p>Console instruments also offers schematic and engineering priority views. During playback select the waveform beside Info to toggle diagnostics. Leaving fullscreen closes the overlay.</p>
+<h2>Explore the new views</h2>
+<p>In Movies or TV shows, open View options and choose Archive or Poster gallery. Episode gallery uses wide thumbnails. Select History in System status to see a 30-second chart of local CPU and memory use.</p>
+<h2 id="gallery">Console gallery</h2>
+<p>These instrument panels frame the schematic or media shelf in Kodi. Choose <b>Configure skin → LCARS → Interface design</b> to switch consoles.</p>
+<section aria-label="Console artwork">
+<figure><img src="tng.png" loading="lazy" alt="The Next Generation console frame"><figcaption>The Next Generation</figcaption></figure>
+<figure><img src="ops.png" loading="lazy" alt="DS9 Federation console frame"><figcaption>DS9 Federation</figcaption></figure>
+<figure><img src="hybrid.png" loading="lazy" alt="Hybrid console frame"><figcaption>Hybrid</figcaption></figure>
+<figure><img src="card.png" loading="lazy" alt="Cardassian console frame"><figcaption>Cardassian</figcaption></figure>
+<figure><img src="borg.png" loading="lazy" alt="Borg console frame"><figcaption>Borg</figcaption></figure>
+<figure><img src="klingon.png" loading="lazy" alt="Klingon console frame"><figcaption>Klingon</figcaption></figure>
+<figure><img src="romulan.png" loading="lazy" alt="Romulan console frame"><figcaption>Romulan</figcaption></figure>
+<figure><img src="vulcan.png" loading="lazy" alt="Vulcan console frame"><figcaption>Vulcan</figcaption></figure>
+<figure><img src="tos.png" loading="lazy" alt="Enterprise TOS console frame"><figcaption>Enterprise TOS</figcaption></figure>
+<figure><img src="voyager.png" loading="lazy" alt="Voyager console frame"><figcaption>Voyager</figcaption></figure>
+<figure><img src="nx.png" loading="lazy" alt="Enterprise NX-01 console frame"><figcaption>Enterprise NX-01</figcaption></figure>
+</section>
+<small>Repository metadata ·
+<a href="addons.xml">addons.xml</a> ·
+<a href="addons.xml.sha256">addons.xml.sha256</a></small>
 <small>Independent fan project based on Confluence by Jezz_X and Team Kodi. Unaffiliated with Kodi and the owners of Star Trek. Original console art by LCARS contributors, CC BY-SA 4.0. <a href="https://github.com/tguindehi/LCARS-Kodi-Repository/">Source and credits</a></small>
 </main>
-<footer>LCARS · 090</footer>
+<footer>LCARS · Kodi 21 + 22</footer>
 </html>
