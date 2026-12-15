@@ -1,14 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.330.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.340.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
-## 0.330.0
+## 0.340.0
 
-New profiles open with the TNG sidebar, rotating schematics and detailed instruments. The console settles after two minutes. Upgrading preserves your preferences.
-
-Try the animated connection between the sidebar and the frame. Choose **Console during playback** in the Home screen settings. The pause strip retracts on resume. Home stays in place beneath the dimmer, with optional Telemetry 0.7.2 keeping the last sensor readings visible.
+The selected key connects to the console in both Home layouts. Try the opening and the 13-second standby preview under **LCARS → System and startup → Startup and standby**. The optional LCARS Telemetry 0.8.0 service can align shutdown with Kodi’s screensaver. The console keeps its shape as each instrument goes dark. Your settings carry over when you upgrade.
 
 ## Optional components
 
@@ -61,7 +59,7 @@ TNG, DS9 Federation, Hybrid and Voyager now share a continuous Home frame across
 
 ## 0.220.0
 
-- Select LCARS Database in the video library to see connected selection rails, local record IDs, season counts and watched totals. Press Right to focus the illuminated scrollbar. LCARS Telemetry 0.7.2 adds an optional percentage gauge.
+- Select LCARS Database in the video library to see connected selection rails, local record IDs, season counts and watched totals. Press Right to focus the illuminated scrollbar. LCARS Telemetry 0.8.0 adds an optional percentage gauge.
 - On Home the TV panel keeps its figures during recordings. Playback uses amber and recordings use red. When both are present the next timer can appear under the active recording.
 - The recent shelf has a wider title rail. Use Engineering → Status line to choose Automatic, Frame rate or Hidden.
 

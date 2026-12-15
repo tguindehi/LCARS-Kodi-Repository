@@ -17,13 +17,13 @@
       "version": "0.1.1"
     },
     "service.lcars.telemetry": {
-      "sha256": "aa8fc085b47e364ce0d05abd3714035ae498db2f33587c27041a6275d25fed76",
-      "version": "0.7.2"
+      "sha256": "f6ab81d1388d29c986af8b66637a0839b7ee9a463f63dac96de391dc68713725",
+      "version": "0.8.0"
     },
     "skin.lcars-kodi": {
-      "sha256": "c1c85f5fc1e1f0bc664ae58e105e05bba66e3599141d3b933b7e5441ddea9503",
-      "version": "0.330.0"
+      "sha256": "114db351a06dc4eeadb06d0cd9b70ca0f150c630250b06e75e18c24bfee491a1",
+      "version": "0.340.0"
     }
   },
-  "tag": "v0.330.0"
+  "tag": "v0.340.0"
 }
