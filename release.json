@@ -9,21 +9,21 @@
       "version": "0.5.0"
     },
     "screensaver.lcars.console": {
-      "sha256": "0bee4cd96588bac75a3830f67384ca0e7177f7686eb61a0619bca0cb93008ac7",
-      "version": "0.6.5"
+      "sha256": "2af04d9b5e6e6106324933a7b3ed2137ab6ded595e3adce2ae9150023c1f27d9",
+      "version": "0.6.6"
     },
     "service.lcars.stardate": {
       "sha256": "3eff85c9dc61078a89fc4beaea0edec8120a97b5bfa96e4ac399f3473a45f560",
       "version": "0.1.1"
     },
     "service.lcars.telemetry": {
-      "sha256": "f6ab81d1388d29c986af8b66637a0839b7ee9a463f63dac96de391dc68713725",
-      "version": "0.8.0"
+      "sha256": "7e355c61a890bde055726b1d02242e75d3a4f21b50f4582576cb9d2c9799f433",
+      "version": "0.8.1"
     },
     "skin.lcars-kodi": {
-      "sha256": "03dcdd19ebf0381b2220d37a01c2d37f33456fcb05d0b5ebf092a609853d5b3c",
-      "version": "0.380.0"
+      "sha256": "a1a88c31a6414723620390d8c6464e0643c6914fd788b9cf14ffedcaee8bdd31",
+      "version": "0.390.0"
     }
   },
-  "tag": "v0.380.0"
+  "tag": "v0.390.0"
 }

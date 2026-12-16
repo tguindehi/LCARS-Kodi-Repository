@@ -1,12 +1,18 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.380.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.390.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
-## 0.380.0
+## 0.390.0
 
-Skin Settings explains each option on the right. In DS9, leave Videos selected on Home to follow the station into Operations or a docking pylon. Enable automatic inspections and choose a rotation interval of at least 30 seconds.
+Finish playback and let any Up Next preview close before updating. Existing profiles keep their preferences.
+
+On Home, choose DS9 Federation, leave Videos selected and watch the camera move into Operations or a docking pylon. Enable automatic inspections and turn off Engineering on Home. When cycling drawings, allow at least 30 seconds per view.
+
+Choose Schematic, Cutaway or Solid under Skin Settings → LCARS → Schematics → DS9 equipment. Compare the three views on System. Weather keeps its own map. Its sweep pauses when the console goes into standby.
+
+In Movies and TV Shows, the sweep and amber pointer travel in opposite directions across the full station inset. Settings, shortcuts, Telemetry 0.8.1 and Night Watch 0.6.6 now explain more choices in English and German.
 
 Up Next moves to the upper left. Choose Simple in the add-on for a smaller translucent prompt.
 
@@ -61,7 +67,7 @@ TNG, DS9 Federation, Hybrid and Voyager now share a continuous Home frame across
 
 ## 0.220.0
 
-- Select LCARS Database in the video library to see connected selection rails, local record IDs, season counts and watched totals. Press Right to focus the illuminated scrollbar. LCARS Telemetry 0.8.0 adds an optional percentage gauge.
+- Select LCARS Database in the video library to see connected selection rails, local record IDs, season counts and watched totals. Press Right to focus the illuminated scrollbar. LCARS Telemetry 0.8.1 adds an optional percentage gauge.
 - On Home the TV panel keeps its figures during recordings. Playback uses amber and recordings use red. When both are present the next timer can appear under the active recording.
 - The recent shelf has a wider title rail. Use Engineering → Status line to choose Automatic, Frame rate or Hidden.
 
