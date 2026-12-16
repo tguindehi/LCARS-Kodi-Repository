@@ -1,8 +1,20 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.400.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.410.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.410.0
+
+Finish playback and let any Up Next preview close before updating. Existing profiles keep their preferences. Only the skin has changed.
+
+On Home, select Videos and leave the main menu focused. Each ship or station turns through 360°. The camera follows a moving target into a close view, pulls back and continues in the same direction. A second inspection and a full wide turn complete the sequence.
+
+To try DS9, choose DS9 Federation, turn off Engineering on Home and use the theme's own schematics. Open Skin Settings → LCARS → Schematics → Schematics and rotation. Set Schematic inspections to Overview and detail for close views or Overview only for uninterrupted rotation. When cycling drawings, allow at least 30 seconds per drawing. Reduced motion and low power pause the camera.
+
+DS9 also turns beside recently added movies and TV shows. Under Skin Settings → LCARS → Schematics → Equipment view, compare Schematic, Cutaway and Solid on the System panel. These options work in all eleven designs.
+
+Settings and submenus connect the selected row to its controls and help. In TV or Radio, open the guide's side menu and use View to switch between Timeline and One-hour guide. The shorter view gives brief programmes more space. Browsing channels leaves the tuned stream alone.
 
 ## 0.400.0
 
@@ -36,6 +48,18 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.410.0
+
+Beende vor dem Update die Wiedergabe und warte, bis die Vorschau von Up Next geschlossen ist. Nur der Skin hat sich geändert.
+
+Bleibe auf der Startseite im Hauptmenü auf Videos. Schiffe und Stationen drehen sich um 360°. Die Kamera folgt einem bewegten Ziel, fährt bis zur Detailansicht heran und zieht sich wieder zurück. Die Drehung geht in derselben Richtung weiter. Nach dem zweiten Ziel folgt eine ganze Runde in der Übersicht.
+
+Für DS9 wähle DS9 Föderation, schalte Technik auf der Startseite aus und nutze die Schemata des Designs. Öffne Skin-Einstellungen → LCARS → Schemata → Schemata und Wechsel. Wähle unter Detailansichten der Schaltpläne entweder Übersicht und Details oder Nur Übersicht für eine Drehung ohne Zoom. Beim Wechsel der Zeichnungen braucht jede Ansicht mindestens 30 Sekunden für den Zoom. Weniger Bewegung und der Energiesparmodus halten die Kamera an.
+
+DS9 dreht sich auch neben den zuletzt hinzugefügten Filmen und Serien. Unter Skin-Einstellungen → LCARS → Schemata → Bauteilansicht kannst du Schema, Schnitt und Vollmodell am selben Gerät vergleichen. Das funktioniert bei allen elf Designs. Schau dir zum Beispiel die Energieversorgung unter System an.
+
+Die Einstellungen und Untermenüs verbinden die ausgewählte Zeile mit den Bedienelementen und der Hilfe. Im TV- und Radio-Programm wählst du im Seitenmenü unter Ansicht zwischen der Zeitleiste und Eine Stunde. Die kurze Ansicht bietet mehr Platz für kurze Sendungen. Beim Durchblättern der Sender läuft das aktuelle Programm weiter.
 
 ### Neu in 0.400.0
 
