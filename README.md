@@ -1,8 +1,20 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.410.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.420.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.420.0
+
+Finish playback and close any Up Next prompt before updating. Only the skin changes. The artwork uses less space and existing profiles keep their preferences.
+
+On the Home menu, stop on Weather or Pictures. A frame selects an area of the planet, its atmosphere or its rings. The instrument magnifies that area, traces the details and returns to the full drawing. These are illustrations. Your weather provider still supplies the forecast.
+
+Choose Skin Settings → LCARS → Schematics → Schematics and rotation. Under Schematic inspections, select Still overview to stop camera motion while keeping the rest of the console active. Choose Overview only for rotation without close-ups. To see inspections, allow motion, select Overview and detail and give each drawing at least 30 seconds if cycling is on.
+
+Open TV and browse channels while one plays. The marker stays with the tuned channel while the highlight follows your selection. The guide distinguishes the current programme from the channel you tuned. During playback, open the controls and press Up to seek when your TV service provides a usable buffer.
+
+Recordings show their date in LCARS Database. Open a folder to see individual recordings. When the backend supplies them, watched counts, resume points and recording sizes appear in the details.
 
 ## 0.410.0
 
@@ -48,6 +60,18 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.420.0
+
+Beende die Wiedergabe vor dem Update und schließe die Vorschau von Up Next. Nur der Skin ändert sich. Die Grafiken brauchen weniger Platz und deine Einstellungen bleiben erhalten.
+
+Bleibe im Hauptmenü auf Wetter oder Bilder. Ein Rahmen markiert einen Bereich des Planeten, seiner Atmosphäre oder seiner Ringe. Das Instrument vergrößert den Ausschnitt, zeichnet Einzelheiten nach und wechselt wieder zur Übersicht. Die Grafiken sind Illustrationen. Die Vorhersage kommt weiterhin von deinem Wetterdienst.
+
+Öffne Skin-Einstellungen → LCARS → Schemata → Schemata und Wechsel. Wähle unter Detailansichten der Schaltpläne die Option Standbild, um die Kamera anzuhalten. Die übrige Konsole bleibt aktiv. Nur Übersicht zeigt die Drehung ohne Zoom. Für Nahaufnahmen aktiviere die Bewegung und wähle Übersicht und Details. Beim automatischen Wechsel braucht jede Zeichnung mindestens 30 Sekunden.
+
+Öffne TV und blättere bei laufender Wiedergabe durch die Sender. Der eingestellte Sender behält seine Markierung, während die Auswahl weiterwandert. Im Programm erkennst du getrennt, was gerade läuft und welcher Sender eingestellt ist. Wenn ein nutzbarer Zeitversatzpuffer vorhanden ist, öffne bei laufendem Bild die Steuerung und drücke nach oben, um zu spulen.
+
+In der LCARS-Datenbank siehst du das Datum der Aufnahmen. Öffne einen Ordner für die einzelnen Sendungen. Die Detailansicht zeigt je nach Datenquelle auch die Zahl der gesehenen Aufnahmen, die Wiedergabeposition und die Dateigröße.
 
 ### Neu in 0.410.0
 
