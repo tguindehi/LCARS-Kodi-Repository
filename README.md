@@ -1,14 +1,14 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.370.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.380.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
-## 0.370.0
+## 0.380.0
 
-LCARS Database marks the playing episode, film or file with live progress and a pause indicator. The optional Up Next add-on uses the active console design. Home and Settings have new connections.
+Skin Settings explains each option on the right. In DS9, leave Videos selected on Home to follow the station into Operations or a docking pylon. Enable automatic inspections and choose a rotation interval of at least 30 seconds.
 
-Leave Videos selected on Home to inspect a ship or station. The targeting frame follows the station as it turns, then the display zooms in through four levels. Standalone equipment drawings keep the scanner out of the way. Select an interval of at least 30 seconds under **Rotation controls** to see a complete pass.
+Up Next moves to the upper left. Choose Simple in the add-on for a smaller translucent prompt.
 
 ## Optional components
 
