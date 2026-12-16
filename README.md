@@ -1,12 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.340.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.350.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
-## 0.340.0
+## 0.350.0
 
-The selected key connects to the console in both Home layouts. Try the opening and the 13-second standby preview under **LCARS → System and startup → Startup and standby**. The optional LCARS Telemetry 0.8.0 service can align shutdown with Kodi’s screensaver. The console keeps its shape as each instrument goes dark. Your settings carry over when you upgrade.
+The horizontal Home menu keeps the active category centred. The sidebar connects at the selected row. Move to a submenu or an add-on shortcut to follow the route. Reduced motion keeps the connection static. Add-on information keeps action labels at full brightness.
 
 ## Optional components
 
