@@ -1,12 +1,22 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.390.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.400.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
-## 0.390.0
+## 0.400.0
 
-Finish playback and let any Up Next preview close before updating. Existing profiles keep their preferences.
+Finish playback and let any Up Next preview close before updating. Existing profiles keep their preferences. Only the skin has changed.
+
+In Estuary, press Right from Movies or TV Shows to reach Recently added. If your library menu omits that shortcut, Right goes to the first available one. Press Up from the shortcuts to reach the titles. In Confluence, press Up from the main menu.
+
+From a movie, episode or album on Home, press Up to select the heading. Use Left or Right to change the list, or press OK to choose from a menu. Down returns to the titles. An empty list keeps its heading available.
+
+Each list remembers your choice until Kodi restarts. To save a default, go to Skin Settings → LCARS → Home screen. The guide follows the highlighted setting in all eleven designs.
+
+DS9 uses a single camera image throughout each zoom. Choose Cutaway under Skin Settings → LCARS → Schematics → DS9 equipment to see the service openings, optical paths and circuit boards. Try System for station power or Videos for the rotating inspection.
+
+## 0.390.0
 
 On Home, choose DS9 Federation, leave Videos selected and watch the camera move into Operations or a docking pylon. Enable automatic inspections and turn off Engineering on Home. When cycling drawings, allow at least 30 seconds per view.
 
@@ -26,6 +36,18 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.400.0
+
+Beende vor dem Update die Wiedergabe und warte, bis die Vorschau von Up Next geschlossen ist. Nur der Skin hat sich geändert.
+
+Im Estuary-Menü gelangst du von Filme oder Serien mit Rechts zu Zuletzt hinzugefügt. Fehlt diese Verknüpfung, wählt Kodi die erste verfügbare. Mit Hoch erreichst du die Titel. Bei Confluence drückst du direkt im Hauptmenü auf Hoch.
+
+Gehe auf der Startseite von einem Film, einer Folge oder einem Album mit Hoch zur Überschrift. Wechsle die Ansicht mit Links und Rechts oder öffne die Auswahl mit OK. Mit Runter kommst du zu den Titeln. Auch bei einer leeren Liste bleibt die Überschrift erreichbar.
+
+Kodi behält deine Wahl für jede Leiste bis zum Neustart. Eine dauerhafte Vorgabe speicherst du unter Skin-Einstellungen → LCARS → Startbildschirm. Die Erläuterung rechts folgt in allen elf Designs der markierten Einstellung.
+
+Beim Zoom auf DS9 ist immer nur ein Kamerabild zu sehen. Unter Skin-Einstellungen → LCARS → Schemata → DS9-Bauteile zeigt die Ansicht Schnitt die Baugruppen mit offenen Gehäusen, Lichtleitern und Platinen. Unter System siehst du die Energieversorgung, unter Videos die rotierende Station.
 
 ### Einrichtung auf Deutsch
 
