@@ -1,12 +1,14 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.350.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.360.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
-## 0.350.0
+## 0.360.0
 
-The horizontal Home menu keeps the active category centred. The sidebar connects at the selected row. Move to a submenu or an add-on shortcut to follow the route. Reduced motion keeps the connection static. Add-on information keeps action labels at full brightness.
+Leave the Home selection on Videos with the full ship or station on the instrument display. Under **Rotation controls**, choose **Schematic inspections** and allow at least 30 seconds between changes. The unconfigured interval is now one minute. Saved choices remain in effect.
+
+Database view gains dated folders when sorted by date, compact identifiers and a brighter focus. The Options drawer keeps both sort directions visible. The played section remains visible during seeking.
 
 ## Optional components
 
