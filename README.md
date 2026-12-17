@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.430.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.430.1) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.430.1
+
+Finish playback before updating. Cutaway and Solid equipment views show the correct artwork again on Music, Add-ons, System and other Home panels. Both layouts use the drawing selected for each panel, including custom selections. This skin update reuses LCARS Artwork 1.0.0.
 
 ## 0.430.0
 
