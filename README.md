@@ -1,8 +1,18 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.460.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.470.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.470.0
+
+Finish playback and close any Up Next prompt before updating. Only the skin changes. Kodi reuses LCARS Artwork 1.0.0.
+
+Open **Skin settings → LCARS**. Follow the illuminated links from category to option. Each of the eleven consoles has its own connectors and switch markings. A check means on and a dash means off. Original control shapes remain available.
+
+The option guide illustrates navigation, focus, schematic inspection, standby, playback, alerts and list density. These short examples leave your settings and playback alone. Minimal framing keeps the component drawing. Reduced motion and power saving keep the examples still.
+
+Selection and confirmation dialogs have clearer focus cues. In the TV Guide, amber marks timer conflicts and errors. Red identifies active recordings. LCARS Database sends a brief signal to the details after scrolling stops.
 
 ## 0.460.0
 
@@ -94,6 +104,16 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.470.0
+
+Beende die Wiedergabe und schließe die Vorschau von Up Next vor dem Update. Nur der Skin ändert sich. Kodi verwendet LCARS Artwork 1.0.0 weiter.
+
+Öffne die **Skin-Einstellungen → LCARS**. Die beleuchteten Verbindungen führen von der Kategorie zur gewählten Option. Jede der elf Konsolen hat eigene Verbindungsstücke und Schalter. Ein Häkchen steht für Ein, ein Strich für Aus. Die ursprünglichen Bedienelemente bleiben verfügbar.
+
+Die Hilfe zeigt Beispiele für Navigation, Auswahl, Detailansicht, Standby, Wiedergabe, Alarmanzeigen und Listendichte. Die Beispiele verändern weder Einstellungen noch Wiedergabe. Bei minimalem Rahmen bleibt die Bauteilzeichnung sichtbar. Bei reduzierter Bewegung oder im Energiesparmodus sind die Beispiele statisch.
+
+In Auswahl- und Bestätigungsdialogen ist der Fokus deutlicher zu sehen. Im TV-Programm kennzeichnet Orange Timerkonflikte und Fehler, Rot laufende Aufnahmen. In der LCARS-Datenbank wandert nach dem Scrollen ein kurzer Lichtimpuls zu den Details.
 
 ### Neu in 0.460.0
 
