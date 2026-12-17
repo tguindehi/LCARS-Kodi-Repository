@@ -1,8 +1,16 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.450.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.460.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.460.0
+
+Finish playback and close any Up Next prompt before updating. Only the skin changes. Kodi reuses LCARS Artwork 1.0.0.
+
+Open **Videos** on Home. The upper left of the main schematic identifies the ship or station. The second field shows the inspection target during a close-up. Both follow the displayed model when you cycle through drawings or choose another family.
+
+Settings, information panels and playback controls use the console's own dividers. LCARS Database uses more of the available episode and season details. The channel list distinguishes recordings (DVR) from live broadcasts and other playback. Timer markers highlight conflicts and recording activity.
 
 ## 0.450.0
 
@@ -86,6 +94,14 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.460.0
+
+Beende die Wiedergabe und schließe die Vorschau von Up Next vor dem Update. Nur der Skin ändert sich. Kodi verwendet LCARS Artwork 1.0.0 weiter.
+
+Öffne **Videos** im Hauptmenü. Oben links in der großen Zeichnung steht der Name des Schiffs oder der Station. Bei einer Nahaufnahme erscheint daneben das untersuchte Bauteil. Beide Angaben folgen der Zeichnung, auch beim automatischen Wechsel oder bei einer anderen Designfamilie.
+
+Die Trennlinien in Einstellungen, Infodialogen und Wiedergabesteuerung passen zur Konsole. Die Datenbankansicht nutzt mehr der verfügbaren Angaben zu Staffeln und Folgen. In der Senderliste sind Aufnahmen (DVR), Live-Sendungen und andere Videos leichter zu unterscheiden. Markierungen weisen auf Timerkonflikte und laufende Aufnahmen hin.
 
 ### Neu in 0.450.0
 
