@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.510.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.520.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.520.0
+
+LCARS Classic marks the focused button with a bright edge and joins the directory and shortcuts to the frame. Confluence and Estuary are now LCARS Modern — Horizontal and Vertical. Up Next prompts slide in from the left.
 
 ## 0.510.0
 
@@ -92,7 +96,7 @@ Settings and submenus connect the selected row to its controls and help. In TV o
 
 Finish playback and let any Up Next preview close before updating. Existing profiles keep their preferences. Only the skin has changed.
 
-In Estuary, press Right from Movies or TV Shows to reach Recently added. If your library menu omits that shortcut, Right goes to the first available one. Press Up from the shortcuts to reach the titles. In Confluence, press Up from the main menu.
+In LCARS Modern — Vertical, press Right from Movies or TV Shows to reach Recently added. If your library menu omits that shortcut, Right goes to the first available one. Press Up from the shortcuts to reach the titles. In LCARS Modern — Horizontal, press Up from the main menu.
 
 From a movie, episode or album on Home, press Up to select the heading. Use Left or Right to change the list, or press OK to choose from a menu. Down returns to the titles. An empty list keeps its heading available.
 
@@ -120,6 +124,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.520.0
+
+In LCARS Classic zeigt ein heller Rand den Fokus. Das Verzeichnis und die Add-ons sind mit dem Rahmen verbunden. Confluence und Estuary heißen jetzt LCARS Modern — Horizontal und Vertikal. Up Next gleitet von links ins Bild.
 
 ### Neu in 0.510.0
 
@@ -191,7 +199,7 @@ Die Einstellungen und Untermenüs verbinden die ausgewählte Zeile mit den Bedie
 
 Beende vor dem Update die Wiedergabe und warte, bis die Vorschau von Up Next geschlossen ist. Nur der Skin hat sich geändert.
 
-Im Estuary-Menü gelangst du von Filme oder Serien mit Rechts zu Zuletzt hinzugefügt. Fehlt diese Verknüpfung, wählt Kodi die erste verfügbare. Mit Hoch erreichst du die Titel. Bei Confluence drückst du direkt im Hauptmenü auf Hoch.
+In LCARS Modern — Vertikal gelangst du von Filme oder Serien mit Rechts zu Zuletzt hinzugefügt. Fehlt diese Verknüpfung, wählt Kodi die erste verfügbare. Mit Hoch erreichst du die Titel. In LCARS Modern — Horizontal drückst du direkt im Hauptmenü auf Hoch.
 
 Gehe auf der Startseite von einem Film, einer Folge oder einem Album mit Hoch zur Überschrift. Wechsle die Ansicht mit Links und Rechts oder öffne die Auswahl mit OK. Mit Runter kommst du zu den Titeln. Auch bei einer leeren Liste bleibt die Überschrift erreichbar.
 
