@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.470.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.480.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.480.0
+
+The option guide follows the current selection and distinguishes continuous operation from timed standby. The new dimming chart shows the hours on both sides of midnight. Kodi reuses LCARS Artwork 1.0.0.
 
 ## 0.470.0
 
@@ -104,6 +108,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.480.0
+
+Die Hilfe folgt der Auswahl und unterscheidet zwischen Dauerbetrieb und zeitgesteuertem Standby. Die neue Anzeige für die Dimmung zeigt die Zeiten vor und nach Mitternacht. Kodi verwendet LCARS Artwork 1.0.0 weiter.
 
 ### Neu in 0.470.0
 
