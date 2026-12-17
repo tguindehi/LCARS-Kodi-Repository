@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.490.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.500.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.500.0
+
+Choose LCARS Classic in Skin settings → LCARS → Appearance → Navigation layout. Use Right for Direct Access, then Right again for the shelf or playback controls. Custom startup selections now preserve the opening sequence. Kodi reuses LCARS Artwork 1.0.0.
 
 ## 0.490.0
 
@@ -112,6 +116,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.500.0
+
+LCARS Classic findest du unter Skin-Einstellungen → LCARS → Erscheinungsbild → Navigation. Mit Rechts öffnest du den Direktzugriff, erneut Rechts führt zur Medienauswahl oder Wiedergabesteuerung. Die Startanimation berücksichtigt die gespeicherte Startkategorie. Kodi verwendet LCARS Artwork 1.0.0 weiter.
 
 ### Neu in 0.490.0
 
@@ -311,6 +319,8 @@ TNG, DS9 Federation, Hybrid and Voyager now share a continuous Home frame across
 The release ZIPs include the runtime XML, Python and assets. See `release.json` for the versions and SHA-256 hashes. With Python 3.9 or newer, run `python assemble.py` in a clean checkout to verify and build the site in `site/`. To use local release ZIPs, pass the directory containing all seven files as the first argument.
 
 ## Credits
+
+LCARS-Kodi contributors develop the Home layouts, controls, original artwork and sounds. LCARS Classic brings the early console design back into the current skin.
 
 Based on [Confluence](https://github.com/xbmc/skin.confluence) by Jezz_X and Team Kodi. Skin code and repository scripts are GPL-2.0-only. Original console art and sound design by LCARS contributors are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the packages for licence texts, upstream credits and font terms.
 
