@@ -1,8 +1,16 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.430.1) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.440.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.440.0
+
+Finish playback and close any Up Next prompt before updating. Only the skin changes. Kodi reuses LCARS Artwork 1.0.0.
+
+Home loads the instruments for the selected layout. The fallback memory readout shows the percentage of free RAM and the installed capacity. This reduces redraws at rest while keeping the full rotation and inspection sequence.
+
+Federation keys share their colour with the connecting lines. The TV guide keeps a visible border on short programmes. Recording conflicts and errors take priority over reminders. The playback display distinguishes a paused or delayed programme from normal live decoding. Solid highlights now use dark lettering in context menus, actions and secondary rows.
 
 ## 0.430.1
 
