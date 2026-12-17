@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.520.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.530.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.530.0
+
+In standby, the console insignia takes the place of a Home schematic or scan. The instruments keep their own shutdown sequence. LCARS Classic adds a connected Direct Access heading and a position indicator for recently added titles.
 
 ## 0.520.0
 
@@ -124,6 +128,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.530.0
+
+Im Standby erscheint das Konsolenemblem anstelle der technischen Zeichnung oder des Scans auf der Startseite. Die Instrumente schalten sich weiterhin nacheinander ab. LCARS Classic verbindet den Direktzugriff mit dem Rahmen und zeigt bei neuen Titeln die aktuelle Position an.
 
 ### Neu in 0.520.0
 
