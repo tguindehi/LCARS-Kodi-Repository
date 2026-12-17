@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.480.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.490.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.490.0
+
+Settings now redraw the selected row and help together when motion is off. Preview guide spacing, timeshift, pause and finish time in Playback and TV. The guide and programme details show a single recording badge. Kodi reuses LCARS Artwork 1.0.0.
 
 ## 0.480.0
 
@@ -108,6 +112,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.490.0
+
+Bei ausgeschalteter Bewegung wechseln Auswahl und Hilfe gemeinsam. Unter Wiedergabe und TV gibt es Vorschauen für Programmübersicht, Zeitpuffer, Pause und Endzeit. In der Übersicht und den Sendungsdetails erscheint nur ein Aufnahmesymbol. Kodi verwendet LCARS Artwork 1.0.0 weiter.
 
 ### Neu in 0.480.0
 
