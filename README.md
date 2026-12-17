@@ -1,8 +1,16 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.440.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.450.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.450.0
+
+Finish playback and close any Up Next prompt before updating. Only the skin changes. Kodi reuses LCARS Artwork 1.0.0.
+
+Open **LCARS Database** and select a partially watched movie or file. The detail panel shows its saved position. During playback, the marker follows the playing item as you browse. Season details keep the season code beside the show name.
+
+Press **OK** during playback to see the new controls. The selected key lights at both ends. Press **Up** to seek when the player supports it. With the optional telemetry service, Borg, Klingon, Cardassian, Romulan, Vulcan and TOS consoles have new details around the core meters and main dial.
 
 ## 0.440.0
 
@@ -78,6 +86,14 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.450.0
+
+Beende die Wiedergabe und schließe die Vorschau von Up Next vor dem Update. Nur der Skin ändert sich. Kodi verwendet LCARS Artwork 1.0.0 weiter.
+
+Wähle in der Datenbankansicht einen angefangenen Film oder eine Datei aus. Das Detailfeld zeigt die Stelle, an der du aufgehört hast. Während der Wiedergabe bleibt die Markierung beim laufenden Titel, wenn du durch die Liste blätterst.
+
+Drücke **OK** während der Wiedergabe. Die ausgewählte Taste leuchtet an beiden Enden. Mit **Nach oben** wechselst du zur Zeitleiste, wenn der Player das Spulen unterstützt. Sechs Konsolen haben neue Details an den Anzeigen für die Prozessorkerne und am Hauptinstrument.
 
 ### Neu in 0.420.0
 
