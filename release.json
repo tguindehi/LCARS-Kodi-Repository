@@ -4,13 +4,17 @@
       "sha256": "decbb2c2016634aa095b2b59f664cee0e5b599b67cffb9c7f2ec53f5fdf6cd22",
       "version": "1.1.0"
     },
+    "resource.images.lcars-kodi": {
+      "sha256": "5df024243e165308711d7ec9eeff86e855ace61360abeaf5f366e42f59d4d6f2",
+      "version": "1.0.0"
+    },
     "resource.uisounds.lcars-kodi": {
       "sha256": "3f06718abb1c0f0be6f068aeb63afa41d7353fa03cc5a3a82ff9c4ba3a159a53",
       "version": "0.5.0"
     },
     "screensaver.lcars.console": {
-      "sha256": "2af04d9b5e6e6106324933a7b3ed2137ab6ded595e3adce2ae9150023c1f27d9",
-      "version": "0.6.6"
+      "sha256": "8c421211d09dfb810eeb3393f4078949226a315b9f9dca5b61179bca2a68c98e",
+      "version": "0.6.7"
     },
     "service.lcars.stardate": {
       "sha256": "3eff85c9dc61078a89fc4beaea0edec8120a97b5bfa96e4ac399f3473a45f560",
@@ -21,9 +25,9 @@
       "version": "0.8.1"
     },
     "skin.lcars-kodi": {
-      "sha256": "12589e5972684fcb3400efcebf4a6775640d10d4988b59f724e9a64fedc703ef",
-      "version": "0.420.0"
+      "sha256": "a8e04cc0e30e4eea140c4d605f31b9dd7e6cfa39fbce95ff593bd4c93188415e",
+      "version": "0.430.0"
     }
   },
-  "tag": "v0.420.0"
+  "tag": "v0.430.0"
 }

@@ -1,8 +1,14 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.420.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.430.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.430.0
+
+Finish playback before updating. The repository installs LCARS Artwork 1.0.0 with the skin. The first update downloads the artwork once (634 MiB). Later skin updates reuse it until a new pack is needed. All drawings stay local. Night Watch 0.6.7 can read both this pack and earlier skins.
+
+For offline installation, install the artwork ZIP first and the skin ZIP second. Keep the artwork installed while using 0.430.0 or newer. Version 0.420.0 still includes its own drawings.
 
 ## 0.420.0
 
@@ -222,7 +228,7 @@ TNG, DS9 Federation, Hybrid and Voyager now share a continuous Home frame across
 
 ## Verify and rebuild
 
-The release ZIPs include the runtime XML, Python and assets. See `release.json` for the versions and SHA-256 hashes. With Python 3.9 or newer, run `python assemble.py` in a clean checkout to verify and build the site in `site/`. To use local release ZIPs, pass the directory containing the six files as the first argument.
+The release ZIPs include the runtime XML, Python and assets. See `release.json` for the versions and SHA-256 hashes. With Python 3.9 or newer, run `python assemble.py` in a clean checkout to verify and build the site in `site/`. To use local release ZIPs, pass the directory containing all seven files as the first argument.
 
 ## Credits
 

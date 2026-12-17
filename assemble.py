@@ -13,7 +13,9 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parent
 BASE = "https://tguindehi.github.io/LCARS-Kodi-Repository/"
 REPO = "repository.lcars-kodi"
+ARTWORK = "resource.images.lcars-kodi"
 IDS = {
+    ARTWORK,
     REPO,
     "skin.lcars-kodi",
     "service.lcars.stardate",
@@ -58,8 +60,9 @@ def assemble(folder, output):
         folder_out = output / aid
         folder_out.mkdir()
         path = folder_out / package
+        tag = "artwork-" + version if aid == ARTWORK else spec["tag"]
         if folder is None:
-            url = f"https://github.com/tguindehi/LCARS-Kodi-Repository/releases/download/{spec['tag']}/{package}"
+            url = f"https://github.com/tguindehi/LCARS-Kodi-Repository/releases/download/{tag}/{package}"
             with urlopen(url, timeout=120) as response, path.open("xb") as target:
                 shutil.copyfileobj(response, target)
         else:
@@ -92,7 +95,13 @@ def assemble(folder, output):
                 ):
                     if meta.findtext(".//dir/" + k) != BASE + rel:
                         raise ValueError("Wrong repository location")
+            if aid == ARTWORK and meta.find("extension[@point='kodi.resource.images']") is None:
+                raise ValueError("Missing image provider")
             if aid == "skin.lcars-kodi":
+                imports = meta.findall(f"requires/import[@addon='{ARTWORK}']")
+                expected = {"addon": ARTWORK, "version": spec["packages"][ARTWORK]["version"]}
+                if len(imports) != 1 or imports[0].attrib != expected:
+                    raise ValueError("Wrong artwork dependency")
                 for theme in (
                     "tng",
                     "ops",
