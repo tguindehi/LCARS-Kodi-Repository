@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.530.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.540.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.540.0
+
+LCARS Classic now opens in a sequence matched to its directory, central display and Direct Access. The shelf shows details for the selected title, and the shortcuts connect to the frame. Standby emblems brighten once and settle.
 
 ## 0.530.0
 
@@ -128,6 +132,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.540.0
+
+Die Startsequenz von LCARS Classic folgt jetzt dem Verzeichnis, der zentralen Anzeige und dem Direktzugriff. Die Medienübersicht zeigt Details zum ausgewählten Titel. Die Verknüpfungen sind mit dem Rahmen verbunden. Im Standby leuchtet das Emblem einmal sanft auf.
 
 ### Neu in 0.530.0
 
