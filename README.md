@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.620.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.630.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.630.0
+
+Classic rewrites the keys as they expand into Settings and contract on return. Back from an option returns to its category. The Music browser and queue use the Classic console, with track details and a display for compatible visualisations.
 
 ## 0.620.0
 
@@ -164,6 +168,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.630.0
+
+Classic beschriftet die Tasten beim Öffnen und Schließen der Einstellungen neu. Zurück führt von einer Option zur Kategorie. Musikbibliothek und Wiedergabeliste zeigen die Classic-Konsole mit Titeldetails und Platz für kompatible Visualisierungen.
 
 ### Neu in 0.620.0
 
