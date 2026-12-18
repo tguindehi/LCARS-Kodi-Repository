@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.630.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.640.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.640.0
+
+Classic adapts the console when switching sections. TV channels, Pictures and Weather share the frame. In the Guide, move up from the first channel for view options. Music puts Files first and gives lyrics a dimmed full-screen backdrop.
 
 ## 0.630.0
 
@@ -168,6 +172,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.640.0
+
+Classic passt die Konsole beim Wechsel der Bereiche an. TV-Sender, Bilder und Wetter nutzen den gemeinsamen Rahmen. Im TV-Programm führen die Pfeiltasten vom ersten Sender nach oben zu den Ansichtsoptionen. Musik zeigt Dateien zuerst und Liedtexte vor abgedunkeltem Hintergrund.
 
 ### Neu in 0.630.0
 
