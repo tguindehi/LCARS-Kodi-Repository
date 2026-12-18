@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.610.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.620.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.620.0
+
+Classic opens Settings with expanding keys and adds framed Up Next prompts, a numbered music directory, compact TV indicators and smaller list text. The add-on browser shows download sizes when the repository supplies them.
 
 ## 0.610.0
 
@@ -160,6 +164,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.620.0
+
+Classic öffnet die Einstellungen mit wachsenden Tasten und erhält neue Up-Next-Dialoge, ein nummeriertes Musikmenü, kompakte TV-Anzeigen und kleinere Listenschrift. Der Add-on-Browser zeigt die Downloadgröße an, wenn das Repository sie bereitstellt.
 
 ### Neu in 0.610.0
 
@@ -408,7 +416,11 @@ The release ZIPs include the runtime XML, Python and assets. See `release.json` 
 
 ## Credits
 
-LCARS-Kodi contributors design and maintain LCARS Classic and Modern, the console artwork and sounds, the optional companion add-ons and the Kodi repository. The Confluence translation teams supplied the original interface translations.
+**tguindehi** created the project and leads interface design and testing. **OpenAI Codex** assisted with implementation, review and automated testing.
+
+Projekt, Gestaltung und Praxistests von **tguindehi**. **OpenAI Codex** unterstützte die Entwicklung, die Codeprüfung und die automatisierten Tests.
+
+The Confluence translation teams supplied the original interface translations.
 
 Based on [Confluence](https://github.com/xbmc/skin.confluence) by Jezz_X and Team Kodi. Skin code and repository scripts are GPL-2.0-only. Original console art and sound design by LCARS contributors are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the packages for licence texts, upstream credits and font terms.
 

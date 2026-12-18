@@ -35,6 +35,16 @@ def digest(b):
     return hashlib.sha256(b).hexdigest()
 
 
+def set_download_size(addon, size):
+    """Publish the verified ZIP length in Kodi's catalogue metadata."""
+    metadata = addon.find("extension[@point='xbmc.addon.metadata']")
+    if metadata is None or size <= 0:
+        raise ValueError("Missing add-on metadata or empty package")
+    for previous in metadata.findall("size"):
+        metadata.remove(previous)
+    ET.SubElement(metadata, "size").text = str(size)
+
+
 def verify_installer_link(html, installer):
     # Kodi expects the same filename in the link and its visible label.
     link = f'<a href="{installer}">{installer}</a>'
@@ -120,6 +130,7 @@ def assemble(folder, output):
                             f"{aid}/media/lcars/bridge/{theme}-band-display.png"
                         )
                     )
+            set_download_size(meta, path.stat().st_size)
             collection.append(meta)
     ET.indent(collection)
     raw = ET.tostring(collection, encoding="utf-8", xml_declaration=True) + b"\n"
