@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.560.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.570.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.570.0
+
+Classic Settings uses numbered keys with the same focus treatment as Home. The console insignia replaces idle schematics and stays visible under Kodi’s dimmer. Wake the console to restore the display.
 
 ## 0.560.0
 
@@ -140,6 +144,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.570.0
+
+Die nummerierten Tasten der Classic-Einstellungen folgen dem Stil des Hauptmenüs. Im Ruhezustand ersetzt das Wappen die technische Zeichnung. Es bleibt beim Dimmen sichtbar, bis die Konsole wieder aktiv wird.
 
 ### Neu in 0.560.0
 
@@ -368,7 +376,7 @@ The release ZIPs include the runtime XML, Python and assets. See `release.json` 
 
 ## Credits
 
-LCARS-Kodi contributors develop the Home layouts, controls, original artwork and sounds. LCARS Classic brings the early console design back into the current skin.
+LCARS-Kodi contributors design and maintain LCARS Classic and Modern, the console artwork and sounds, the optional companion add-ons and the Kodi repository. The Confluence translation teams supplied the original interface translations.
 
 Based on [Confluence](https://github.com/xbmc/skin.confluence) by Jezz_X and Team Kodi. Skin code and repository scripts are GPL-2.0-only. Original console art and sound design by LCARS contributors are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the packages for licence texts, upstream credits and font terms.
 
