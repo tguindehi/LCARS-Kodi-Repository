@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.600.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.610.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.610.0
+
+Classic keeps video playing in Settings, the music library and the add-on browser. The inset shows the playing title, progress and pause state. Larger posters leave room for technical details and a compact synopsis.
 
 ## 0.600.0
 
@@ -156,6 +160,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.610.0
+
+Classic zeigt das laufende Video in den Einstellungen, in der Musikbibliothek und im Add-on-Browser. Das Videofenster zeigt Titel, Fortschritt und Pausenstatus. Neben den größeren Postern bleibt Platz für technische Angaben und eine kompakte Inhaltsangabe.
 
 ### Neu in 0.600.0
 
