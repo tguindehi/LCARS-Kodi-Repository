@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.550.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.560.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.560.0
+
+LCARS Classic brings Current Playlist into the library layout. Focus lights connect information panels and playback options. Music details show local track data when a description is missing. Lyrics, volume marks and recording lists are easier to read.
 
 ## 0.550.0
 
@@ -136,6 +140,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.560.0
+
+In LCARS Classic verwendet die aktuelle Wiedergabeliste die Bibliotheksansicht. Leuchtende Verbindungen markieren den aktiven Bereich in den Informationsfenstern und Wiedergabeoptionen. Fehlt eine Beschreibung, erscheinen lokale Musikdaten. Liedtexte, Lautstärkeskala und Aufnahmeliste sind besser lesbar.
 
 ### Neu in 0.550.0
 
