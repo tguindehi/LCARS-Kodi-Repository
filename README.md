@@ -1,8 +1,16 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.570.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.590.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.590.0
+
+LCARS Classic keeps video in the Home display and moves playback controls below the directory. The header contracts in the Database, Settings and TV guide. A square record tab connects to the details panel. The guide uses the full width. Standby emblems brighten on entry and wake.
+
+## 0.580.0
+
+Both branches of the Federation wreath light from the base as the display wakes. The full seal and name follow. Classic adds blended shortcut links and a distinct record tab in LCARS Database. Switching schematics now starts the new camera at its opening angle.
 
 ## 0.570.0
 
@@ -144,6 +152,14 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.590.0
+
+LCARS Classic zeigt Videos im mittleren Fenster. Die Wiedergabetasten stehen unter dem Hauptmenü. In der Datenbank, in den Einstellungen und im TV-Programm wird die Kopfzeile kompakter. Die Auswahl verbindet die Zeile mit den Details. Das TV-Programm nutzt die ganze Breite. Die Wappen leuchten beim Wechsel in den Standby und beim Aufwachen.
+
+### Neu in 0.580.0
+
+Beim Aufwachen leuchten die Zweige des Föderationskranzes von unten nach oben auf. Dann erstrahlen das ganze Siegel und der vollständige Name. Classic verbindet die Add-on-Tasten mit Farbverläufen und hebt die Kennung in der LCARS-Datenbank hervor. Beim Wechsel der Zeichnung beginnt die Drehung im richtigen Winkel.
 
 ### Neu in 0.570.0
 
