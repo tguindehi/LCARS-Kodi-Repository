@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.590.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.600.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.600.0
+
+Wake the Home console with one press and navigate with the next. The Federation wreath dims from the tips to the base. Classic restores the two dividers in Database and Settings, adds library shortcuts and keeps the TV guide full width.
 
 ## 0.590.0
 
@@ -152,6 +156,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.600.0
+
+Der erste Tastendruck weckt die Konsole, der zweite navigiert. Der Kranz der Föderation erlischt von den Spitzen zur Basis. Classic zeigt wieder beide Trennlinien in Datenbank und Einstellungen. Die Bibliothek erhält neue Direktzugriffe. Das TV-Programm behält die volle Breite.
 
 ### Neu in 0.590.0
 
