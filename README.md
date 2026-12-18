@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.640.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.650.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.650.0
+
+Classic connects Engineering, System status, File manager, Profiles and Events to the console. Settings opens Add-ons on its shortcuts in supported views. Uptime and free memory enter standby with their gauges. Music gives visualisations a separate space.
 
 ## 0.640.0
 
@@ -172,6 +176,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.650.0
+
+Classic integriert Technik, Systemstatus, Dateimanager, Profile und Ereignisse in die Konsole. In den unterstützten Ansichten öffnen sich die Add-ons über die Einstellungen mit Fokus auf den Schnellzugriffen. Laufzeit und freier Speicher wechseln mit ihren Anzeigen in Bereitschaft. Musikvisualisierungen erhalten einen eigenen Bereich.
 
 ### Neu in 0.640.0
 
@@ -441,3 +449,5 @@ The Confluence translation teams supplied the original interface translations.
 Based on [Confluence](https://github.com/xbmc/skin.confluence) by Jezz_X and Team Kodi. Skin code and repository scripts are GPL-2.0-only. Original console art and sound design by LCARS contributors are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the packages for licence texts, upstream credits and font terms.
 
 An independent fan project, unaffiliated with Kodi and the owners of Star Trek.
+
+[Optional Spectrum and Waveform previews](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0) for Windows x64 are separate downloads. Choose your Kodi major version. On Linux use a compatible visualisation from your distribution.
