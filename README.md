@@ -1,8 +1,12 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.540.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.550.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## 0.550.0
+
+LCARS Classic connects the Library, TV and Settings headings to the console frame. New focus cues distinguish the selected record, channel and settings pane. Dialogs and playback controls share the same colour accents.
 
 ## 0.540.0
 
@@ -132,6 +136,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.550.0
+
+LCARS Classic verbindet die Titel von Bibliothek, TV und Einstellungen mit dem Konsolenrahmen. Neue Markierungen zeigen den ausgewählten Eintrag, den Sender und den aktiven Einstellungsbereich. Dialoge und Wiedergabesteuerung greifen die gleichen Farben auf.
 
 ### Neu in 0.540.0
 
