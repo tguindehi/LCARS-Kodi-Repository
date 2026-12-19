@@ -1,8 +1,20 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.650.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.660.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
+
+## Music visualisations on Windows x64
+
+1. In the add-on browser, check for updates. Open **Install from repository → LCARS for Kodi Repository → Look and feel → Visualisation**.
+2. Install **Spectrum (DX11 preview 2)** or **Waveform (DX11 preview 2)**. Kodi selects the compatible build. These unofficial previews can coexist with the original add-ons.
+3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
+
+The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.660.0
+
+Classic Settings gains split category keys, clearer selection and dedicated switch ends. On Windows x64 the LCARS repository now offers optional Spectrum and Waveform previews matched to Kodi 21 or 22.
 
 ## 0.650.0
 
@@ -176,6 +188,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.660.0
+
+Die Classic-Einstellungen haben geteilte Kategorietasten, eine klarere Auswahl und eigene Schalterfelder. Unter Windows x64 bietet das LCARS-Repository jetzt optionale Vorschauversionen von Spectrum und Waveform für Kodi 21 und 22.
 
 ### Neu in 0.650.0
 
@@ -436,7 +452,7 @@ TNG, DS9 Federation, Hybrid and Voyager now share a continuous Home frame across
 
 ## Verify and rebuild
 
-The release ZIPs include the runtime XML, Python and assets. See `release.json` for the versions and SHA-256 hashes. With Python 3.9 or newer, run `python assemble.py` in a clean checkout to verify and build the site in `site/`. To use local release ZIPs, pass the directory containing all seven files as the first argument.
+The release ZIPs include the runtime XML, Python and assets. See `release.json` for the versions and SHA-256 hashes. With Python 3.9 or newer, run `python assemble.py` in a clean checkout to verify and build the site in `site/`. To use local release ZIPs, pass a directory with all eleven files as the first argument. Include the seven ZIPs in `release.json` and the four Windows ZIPs from [dx11-0.650.0](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0). The builder checks their SHA-256 hashes against `DX_BUILDS`.
 
 ## Credits
 
@@ -449,5 +465,3 @@ The Confluence translation teams supplied the original interface translations.
 Based on [Confluence](https://github.com/xbmc/skin.confluence) by Jezz_X and Team Kodi. Skin code and repository scripts are GPL-2.0-only. Original console art and sound design by LCARS contributors are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the packages for licence texts, upstream credits and font terms.
 
 An independent fan project, unaffiliated with Kodi and the owners of Star Trek.
-
-[Optional Spectrum and Waveform previews](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0) for Windows x64 are separate downloads. Choose your Kodi major version. On Linux use a compatible visualisation from your distribution.

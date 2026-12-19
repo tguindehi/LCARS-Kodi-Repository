@@ -25,6 +25,31 @@ IDS = {
 }
 
 
+# Separate release, optional on Windows x64. Kodi selects the compatible
+# version using the binary add-on API dependencies in each original manifest.
+DX_TAG = "dx11-0.650.0"
+DX_BUILDS = {
+    ("visualization.spectrum.native650", "21.0.2"): "7e793c7991ebefb172f2911c40b7d4f273bc33221ff09c820437b843ab132d00",
+    ("visualization.spectrum.native650", "22.1.1"): "fdfa6d56333cc933fcaa489f448fc501af594049364e97afd4af3360a15960b9",
+    ("visualization.waveform.native650", "21.0.2"): "8dccc717015356eccdd1c547b32ac936df30cf9c146e6882198992d592d8b4ac",
+    ("visualization.waveform.native650", "22.1.1"): "c009272b86341ff1dcb0de367b5885d1a7d6dacfb040c9a5a127d3412160535f",
+}
+
+
+def check_visualisation(meta):
+    version = meta.get("version")
+    aid = meta.get("id")
+    api = {"21.0.2": "4.0.0", "22.1.1": "5.0.0"}.get(version)
+    dep = meta.find("requires/import[@addon='kodi.binary.instance.visualization']")
+    viz = meta.find("extension[@point='xbmc.player.musicviz']")
+    if ((aid, version) not in DX_BUILDS or not api or dep is None
+            or dep.get("optional", "false") != "false"
+            or dep.get("version") != api or dep.get("minversion") != api
+            or meta.findtext("extension[@point='xbmc.addon.metadata']/platform") != "windows-x86_64"
+            or viz is None or viz.get("library_windows") != aid + ".dll"):
+        raise ValueError("Unexpected visualisation target")
+
+
 GUIDES = {
     "components-en.png": "2d71883a2b8c83d158af4ff228c7a411c9a74f4ff4a8f37797394a0c2ff5b720",
     "components-de.png": "4c04c390590dbcfa9530fb6f56cf29eba50c03e3bcad5956c0804c316b0980a5",
@@ -61,16 +86,19 @@ def assemble(folder, output):
     output.mkdir(exist_ok=False, parents=True)
     collection = ET.Element("addons")
     sums = []
-    for aid in sorted(IDS):
-        record = spec["packages"][aid]
-        version = record["version"]
+    builds = [(aid, spec["packages"][aid]["version"], spec["packages"][aid]["sha256"])
+              for aid in sorted(IDS)]
+    builds.extend((aid, version, sha) for (aid, version), sha in DX_BUILDS.items())
+    for aid, version, expected_sha in builds:
         if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
             raise ValueError("Invalid version")
         package = f"{aid}-{version}.zip"
         folder_out = output / aid
-        folder_out.mkdir()
+        folder_out.mkdir(exist_ok=True)
         path = folder_out / package
         tag = "artwork-" + version if aid == ARTWORK else spec["tag"]
+        if (aid, version) in DX_BUILDS:
+            tag = DX_TAG
         if folder is None:
             url = f"https://github.com/tguindehi/LCARS-Kodi-Repository/releases/download/{tag}/{package}"
             with urlopen(url, timeout=120) as response, path.open("xb") as target:
@@ -78,7 +106,7 @@ def assemble(folder, output):
         else:
             shutil.copyfile(folder / package, path)
         sha = digest(path.read_bytes())
-        if sha != record["sha256"]:
+        if sha != expected_sha:
             raise ValueError(f"Package mismatch {package}")
         path.with_suffix(".zip.sha256").write_bytes(sha.encode())
         sums.append(f"{sha}  {aid}/{package}")
@@ -88,6 +116,10 @@ def assemble(folder, output):
             meta = ET.fromstring(archive.read(aid + "/addon.xml"))
             if meta.get("id") != aid or meta.get("version") != version:
                 raise ValueError("Incorrect manifest")
+            if tag == DX_TAG:
+                check_visualisation(meta)
+                if aid + "/" + aid + ".dll" not in archive.namelist():
+                    raise ValueError("Missing visualisation DLL")
             for asset in meta.findall(".//assets/*"):
                 name = asset.text
                 if not re.fullmatch(
@@ -96,7 +128,10 @@ def assemble(folder, output):
                     raise ValueError("Unexpected asset")
                 target = folder_out / name
                 target.parent.mkdir(parents=True, exist_ok=True)
-                target.write_bytes(archive.read(aid + "/" + name))
+                image = archive.read(aid + "/" + name)
+                if target.exists() and target.read_bytes() != image:
+                    raise ValueError("Conflicting shared catalogue artwork")
+                target.write_bytes(image)
             if aid == REPO:
                 for k, rel in (
                     ("info", "addons.xml"),
