@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.700.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.710.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,10 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.710.0
+
+Classic links the lyrics display to the album cover and playback timeline, adds richer track details and gives song titles and durations separate columns. The Database, playlist editor and floating dialogs share new curved edges and clearer focus cues.
 
 ## 0.700.0
 
@@ -204,6 +208,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.710.0
+
+Classic verbindet den Liedtext mit Albumcover und Zeitleiste, zeigt mehr Titeldetails und trennt Titel und Dauer in der Musikinfo. Datenbank, Wiedergabelisten-Editor und Dialoge erhalten geschwungene Konturen und klarere Fokusmarkierungen.
 
 ### Neu in 0.700.0
 
