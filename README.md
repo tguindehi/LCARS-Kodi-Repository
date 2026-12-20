@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.780.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.790.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,20 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.790.0
+
+Check, enable and export navigation packs in Sound bank manager. Sound Lab compares Starship Chirps and personal cues side by side. Run setup again to change your design, layout, library view or sound choices. Playback bars separate played time, cache and remaining time.
+
+### Setup and sound banks
+
+In LCARS settings, use Run setup again near Optional components to revisit the layout, design and preferred library view. Select Configure sounds next to open sound configuration after applying your choices. Back cancels the welcome panel. First use can offer optional add-ons. Reopening setup leaves installed add-ons and Kodi’s saved views intact.
+
+Open Alerts and sounds → Sound configuration → Sound bank manager. The dot marks the selected sound bank. Active shows the pack Kodi uses for navigation. The sound count covers eight navigation cues plus startup, recording and playback alerts. The audio check compares only the eight navigation WAVs against the selected collection. A fallback does not count as a local recording.
+
+Select a bank for details. Right leads to group actions. Enable disabled packs asks for confirmation and checks Kodi’s result. Create missing or updated ZIPs prepares local files in the profile’s lcars-packs folder. Move any earlier ZIP out of that folder before rebuilding. Use Add-ons → Install from ZIP file to install or replace a pack, then select Navigation sounds → Link to sound bank. The stock TNG pack comes with Starship Chirps. Kodi keeps the previous pack when a matching bank is unavailable.
+
+Sound Lab → Compare A/B plays the selected cue from Starship Chirps first, then the saved personal collection. Both files are required. The traces are individually normalised and show the duration of each file. Changing the audition leaves the active bank alone. Use bank pins a design after confirmation. Select Follow console in Sound configuration to follow design changes again.
 
 ## 0.780.0
 
@@ -262,6 +276,20 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.790.0
+
+Klangbanken prüfen, aktivieren und exportieren. Das Klanglabor vergleicht Starship Chirps und persönliche Töne nebeneinander. Die Einrichtung für Design, Layout, Bibliotheksansicht und Klänge lässt sich wiederholen. Fortschrittsbalken unterscheiden Wiedergabe, Puffer und Restzeit.
+
+### Einrichtung und Klangbanken
+
+Mit Einrichtung wiederholen lassen sich Layout, Design und Bibliotheksansicht erneut wählen. Anschließend Klänge einrichten öffnet nach der Übernahme die Klangeinstellungen. Zurück bricht die Einrichtung ab.
+
+Unter Alarme und Klänge → Klangeinstellungen → Klangbanken verwalten markiert der Punkt die gewählte Bank. Aktiv kennzeichnet das verwendete Navigationspaket. Die Prüfung vergleicht acht Navigationstöne. Die Anzahl umfasst auch den Startton und die beiden Alarme.
+
+OK zeigt Details und Aktionen. Rechts führt zu den Gruppenaktionen. Deaktivierte Pakete erst nach Prüfung der Liste aktivieren. Neue ZIPs landen unter lcars-packs im Profil. Vorhandene ZIPs vor dem Neuerstellen verschieben. Über Add-ons → Aus ZIP-Datei installieren und anschließend unter Navigationstöne mit der Klangbank verknüpfen. Starship Chirps enthält das TNG-Paket.
+
+Der A/B-Vergleich im Klanglabor spielt zuerst Starship Chirps und dann den persönlichen Ton derselben Bank. Beide Dateien werden benötigt. Die Vorschau ändert die aktive Bank nicht.
 
 ### Neu in 0.780.0
 
