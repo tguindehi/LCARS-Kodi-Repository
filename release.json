@@ -9,8 +9,8 @@
       "version": "1.0.0"
     },
     "resource.uisounds.lcars-kodi": {
-      "sha256": "3f06718abb1c0f0be6f068aeb63afa41d7353fa03cc5a3a82ff9c4ba3a159a53",
-      "version": "0.5.0"
+      "sha256": "2aaa0ef5c9eec4e0bb1b9c19e331ed1e4b38b462e67714853d90ee9e606bb026",
+      "version": "0.6.0"
     },
     "screensaver.lcars.console": {
       "sha256": "8c421211d09dfb810eeb3393f4078949226a315b9f9dca5b61179bca2a68c98e",
@@ -25,9 +25,9 @@
       "version": "0.8.1"
     },
     "skin.lcars-kodi": {
-      "sha256": "797bf0a1c97e1e34301125bb402d92fbfc55f1906418fd5ea59a5e410c87a1ce",
-      "version": "0.750.0"
+      "sha256": "e6b2bb44ad77c031b4dd444b9327457e2f13a8654ae9343f91076b6809aeccca",
+      "version": "0.760.0"
     }
   },
-  "tag": "v0.750.0"
+  "tag": "v0.760.0"
 }

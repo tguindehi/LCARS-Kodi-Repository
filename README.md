@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.750.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.760.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,12 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.760.0
+
+Pointed progress bars return to fullscreen music and extend to video and seeking. Classic gains a segmented temperature gauge. Schematics contract into standby and instruments light in sequence on wake. Starship Chirps 0.6.0 adds distinct Federation, Operations and Voyager confirmations and alerts.
+
+Kodi uses the active sound map for navigation. The skin selects the alert bank by console. If you installed a custom map offline, reapply it after updating Starship Chirps.
 
 ## 0.750.0
 
@@ -224,6 +230,12 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.760.0
+
+Die spitzen Fortschrittsbalken sind im Musikvollbild zurück und erscheinen auch bei Videos und beim Spulen. Classic erhält eine segmentierte Temperaturanzeige. Beim Übergang in den Standby ziehen sich Zeichnungen zusammen. Beim Aufwachen leuchten die Instrumente nacheinander auf. Starship Chirps 0.6.0 unterscheidet Bestätigungen und Alarme für Föderation, Operations und Voyager.
+
+Kodi verwendet für die Navigation die aktive Klangzuordnung. Die Konsole bestimmt den Alarmklang. Eine manuell installierte Zuordnung nach dem Update von Starship Chirps erneut anwenden.
 
 ### Neu in 0.750.0
 
@@ -448,7 +460,7 @@ TNG, DS9 Federation, Hybrid and Voyager now share a continuous Home frame across
 - Open the video library’s view selector and choose LCARS Database for a centred list with artwork, ratings and technical details. The regular List remains available.
 - Home shows a compact Next recording card beside Now playing when both are available and the recent shelf is clear. Empty shortcut lanes can show category details.
 - Compare the linked Federation panels, cooler Voyager colours and equalised button lights. The last sensor readings carry an idle label.
-- Install Starship Chirps 0.5.0 for the longer startup and alert motifs. Red recording pulses in pairs, amber playback more slowly. Night Watch 0.6.2 carries the Voyager palette.
+- Install Starship Chirps 0.6.0 for the longer startup and alert motifs. Red recording pulses in pairs, amber playback more slowly. Night Watch 0.6.2 carries the Voyager palette.
 
 ## 0.200.0
 
