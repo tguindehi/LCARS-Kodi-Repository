@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.770.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.780.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,26 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.780.0
+
+Choose a starting layout and library view on first use. LCARS Database now supports music. Sound Lab compares local and synthesized cues, recording and playback alerts have separate controls, and Starship Chirps 0.8.0 adds eight redesigned banks. Progress bars follow the console design.
+
+### First use and preferred views
+
+Use recommended settings selects TNG, Classic and LCARS Database. To customize these, choose a layout, design or view and press Apply my choices. The next screen offers optional add-ons. Back skips setup. Existing installations keep their settings.
+
+Under Appearance, Preferred library view controls the first list choice in videos, recordings and music. Saved views and Kodi automatic layouts take priority. Press Left to reach shortcuts or View options. Other browsers keep their own layouts.
+
+### Sound configuration
+
+Open Alerts and sounds → Sound configuration. Select a sound collection and follow the console design or choose a fixed bank. Sound Lab lets you preview another bank temporarily. Compare plays the Starship Chirps cue first and the saved personal cue second. Use bank pins that bank for all consoles. In Sound configuration select Follow console to undo the pin.
+
+A personal folder contains lowercase bank directories named tng, ops, hybrid, card, borg, klingon, romulan, vulcan, tos, voyager or nx. Personal collection looks under lcars-sounds in the current profile. Browse can point to another local folder. Use 48 kHz mono 16-bit PCM WAV files. Startup, red and amber can last up to three seconds. Move, select, back, window, open, close, notice and confirm can last up to half a second. Use lowercase filenames, e.g. tng/select.wav. Missing files can use Starship Chirps or remain silent.
+
+Kodi uses one installed pack for navigation. For TNG, Starship Chirps already includes the public navigation sounds. To prepare another bank, select it in Sound configuration and choose Navigation packs. Install the generated ZIP from the lcars-packs folder in your profile using Kodi’s Install from ZIP file command. Repeat only for banks you need. Choose Navigation sounds → Link to sound bank and confirm. Changing the design then selects the matching installed pack. An unavailable pack leaves navigation unchanged. A manual selection in Kodi takes precedence. Kodi managed stops automatic switching and retains the active pack. Rebuild generated packs after changing their source sounds. Keep personal recordings and ZIPs private.
+
+Under Console alerts, choose events and test sounds independently. Active TV recording takes priority in red. Amber indicates playback. Set Play GUI sounds to Always for an audible playback start.
 
 ## 0.770.0
 
@@ -242,6 +262,18 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.780.0
+
+Beim ersten Start Layout und Bibliotheksansicht wählen. LCARS Database unterstützt Musik. Das Klanglabor vergleicht eigene und synthetische Klänge. Konsolenalarme trennen Aufnahme und Wiedergabe. Starship Chirps 0.8.0 bringt acht überarbeitete Klangbanken. Fortschrittsanzeigen folgen dem Design.
+
+### Erster Start und Klangeinstellungen
+
+Die Empfehlung wählt TNG, Classic und LCARS Database. Unter Darstellung lässt sich die Bibliotheksansicht ändern. Gespeicherte Ansichten und Kodis automatische Auswahl haben Vorrang. Links führt zu den Ansichtsoptionen.
+
+Unter Alarme und Klänge die Klangeinstellungen öffnen. Die Klangbank folgt dem Design oder bleibt fest. Vergleichen im Klanglabor spielt zuerst Starship Chirps, dann den persönlichen Klang. Die persönliche Sammlung verwendet lcars-sounds im Profil oder einen gewählten lokalen Ordner. Bankordner und WAV-Dateien klein schreiben, z. B. tng/select.wav. Mono-PCM mit 48 kHz und 16 Bit verwenden. Höchstens drei Sekunden für startup, red und amber, eine halbe Sekunde für Bedienklänge.
+
+Kodi verwendet ein eigenes Navigationspaket. Für weitere Klangbanken unter Navigationspakete ein lokales ZIP erstellen und über Add-ons aus dem Profilordner lcars-packs installieren. Unter Navigationstöne die Verknüpfung mit der Klangbank bestätigen. Fehlt das passende Paket, bleibt die aktuelle Auswahl bestehen. Persönliche Dateien privat halten.
 
 ### Neu in 0.770.0
 
