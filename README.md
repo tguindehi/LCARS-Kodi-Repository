@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.760.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.770.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,18 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.770.0
+
+Choose a personal sound folder for startup, alerts and Sound Lab previews. Starship Chirps 0.7.0 adds original synthesised interface and alert cues for Federation, Operations and Voyager. Kodi navigation sounds remain separately selectable.
+
+### Personal audio
+
+Open Sound source in Sound Lab or Red Alert. Starship Chirps is the default. Personal collection uses the lcars-sounds directory inside the current Kodi userdata profile. Browse selects another local collection. Keep each bank in its own lowercase folder. Supported names are tng, ops, hybrid, card, borg, klingon, romulan, vulcan, tos, voyager and nx.
+
+Use 48 kHz mono 16-bit PCM WAV files. For example, put the Federation recording alert in `tng/red.wav`. The startup, red and amber events can last up to three seconds. Use at most half a second for move, select, back, window, open, close, notice and confirm. A partial set can fall back to Starship Chirps when available. Disable fallback for silence instead. Custom selection affects startup, alerts and previews. The personal directory stays out of saved setups and skin updates.
+
+Kodi navigation uses a single GUI pack across themes. Choose Kodi navigation sounds to switch between installed LCARS packs. Confirm the change. Keep personal recordings and ZIPs private.
 
 ## 0.760.0
 
@@ -230,6 +242,16 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.770.0
+
+Ein eigener Klangordner steht für Start, Alarme und Hörproben zur Verfügung. Starship Chirps 0.7.0 bietet neue synthetische Bedien- und Alarmtöne für Föderation, Operations und Voyager. Die Kodi-Navigationstöne lassen sich separat auswählen.
+
+### Eigene Klänge
+
+Unter Klangquelle in der Hörprobe oder beim roten Alarm lässt sich die persönliche Sammlung auswählen. Lege im Kodi-Profil den Ordner lcars-sounds an oder wähle einen lokalen Ordner. Ein Beispiel für den Aufnahmealarm ist `tng/red.wav`. Verwende WAV-Dateien mit 48 kHz und 16 Bit Mono-PCM. Für startup, red und amber gelten höchstens drei Sekunden. Die kurzen Bedienklänge dürfen höchstens eine halbe Sekunde dauern. Starship Chirps kann fehlende Klänge ersetzen.
+
+Die Navigation verwendet ein eigenes Kodi-Klangpaket für alle Designs. Aktiviere ein installiertes Paket unter Kodi-Navigationstöne. Bestätige die Änderung. Persönliche Dateien gehören weder ins Repository noch in öffentliche Pakete.
 
 ### Neu in 0.760.0
 
