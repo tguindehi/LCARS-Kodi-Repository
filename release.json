@@ -25,9 +25,9 @@
       "version": "0.8.1"
     },
     "skin.lcars-kodi": {
-      "sha256": "10e4c67f843fb17fe0c151a9e9b779b792ae77c7b271a2b05bf8dfad34493c2c",
-      "version": "0.840.0"
+      "sha256": "39cdfb375606f540b200063a1ccb3c426f1a9035f0e4bf3cb7c89eed88ebab6a",
+      "version": "0.850.0"
     }
   },
-  "tag": "v0.840.0"
+  "tag": "v0.850.0"
 }
