@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.890.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.950.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,18 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.950.0
+
+Cardassian Classic brings the curved selection rail to Music, Pictures and the add-on browser. The new frame opens around your artwork or live playback and follows the change to Now Playing.
+
+## 0.910.0
+
+The Cardassian Home screen has an open instrument cluster again. The fan folds into the lens as you enter the video library, and angled labels follow the buttons. Reduced motion switches directly between layouts.
+
+## 0.900.0
+
+The native Cardassian console now reconfigures its fan and instruments between Home and the video library. Classic keeps movie playback moving behind the programme guide. Modern restores themed System shortcuts.
 
 ## 0.890.0
 
@@ -316,6 +328,18 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.950.0
+
+In der klassischen cardassianischen Ansicht erhalten Musik, Bilder und der Add-on-Browser eine geschwungene Auswahlleiste. Der neue Rahmen öffnet sich um das Cover, Foto oder laufende Video und passt sich beim Musikstart an.
+
+### Neu in 0.910.0
+
+Auf der cardassianischen Startseite stehen die Instrumente wieder frei. Beim Wechsel in die Videobibliothek klappt der Tastenfächer in die Linse ein. Die Schrift folgt der Neigung der Tasten. Bei reduzierter Bewegung wechselt die Ansicht sofort.
+
+### Neu in 0.900.0
+
+Die cardassianische Konsole ordnet Tasten und Instrumente beim Wechsel zwischen Startseite und Videobibliothek neu an. In Classic laufen Filme hinter dem Programmführer weiter. Modern zeigt die Systemtasten im jeweiligen Design.
 
 ### Neu in 0.890.0
 
