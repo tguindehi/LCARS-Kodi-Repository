@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.980.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.990.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -12,9 +12,9 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
 
-## 0.980.0
+## 0.990.0
 
-Cardassian Classic now waits for the first library frame before playing its Home transition. Music, Pictures, Add-ons, TV, Weather and Settings also reconfigure the console on entry. Reduced motion stays instant.
+Cardassian Classic adds LCARS Database for Pictures with a larger preview. Rounded shortcuts, View Options, programme and episode controls now match the browser. The console reassembles on the way back to Home.
 
 ## 0.910.0
 
@@ -329,9 +329,9 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 
 ![Optional components on first start](components-en.png)
 
-### Neu in 0.980.0
+### Neu in 0.990.0
 
-Die klassische cardassianische Konsole startet den Übergang vom Hauptmenü erst, wenn die Bibliotheksansicht bereit ist. Auch Musik, Bilder, Add-ons, TV, Wetter und Einstellungen bauen die Konsole beim Öffnen um. Mit reduzierter Bewegung erfolgt der Wechsel sofort.
+Die klassische cardassianische Konsole bietet die LCARS-Datenbank jetzt auch für Bilder mit grösserer Vorschau. Abgerundete Tasten, Ansichtsoptionen und Programminformationen passen zum Browser. Beim Zurückkehren baut sich die Startkonsole wieder auf.
 
 ### Neu in 0.910.0
 
