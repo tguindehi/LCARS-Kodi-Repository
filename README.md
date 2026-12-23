@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.960.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.970.0) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -12,9 +12,9 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
 
-## 0.960.0
+## 0.970.0
 
-Cardassian Classic now opens a dedicated browser from the Add-ons button on Home. Curved panels extend to Music, Pictures, TV, Weather and dialogs. Playback gets separate transitions for the technical pane, options and stream menus. Pictures and Weather keep the video renderer active.
+Cardassian Classic frames Music, Pictures, TV channels, Weather and Add-ons with sweeping curves. The add-on list releases its highlight when you move to Shortcuts. Telemetry 0.8.2 shortens Kodi session time in the SYS dial.
 
 ## 0.910.0
 
@@ -329,9 +329,9 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 
 ![Optional components on first start](components-en.png)
 
-### Neu in 0.960.0
+### Neu in 0.970.0
 
-In der klassischen cardassianischen Ansicht öffnet die Add-ons-Taste auf der Startseite einen eigenen Browser. Musik, Bilder, TV, Wetter und Dialoge erhalten geschwungene Rahmen. Technische Daten, Videooptionen und Spurauswahl öffnen sich mit eigenen Übergängen. Bei Bildern und Wetter bleibt die Videowiedergabe aktiv.
+In der klassischen cardassianischen Ansicht fassen geschwungene Bögen Musik, Bilder, TV-Kanäle, Wetter und Add-ons ein. Beim Wechsel zu den Verknüpfungen erlischt die Markierung in der Add-on-Liste. Telemetrie 0.8.2 kürzt die Kodi-Laufzeit in der SYS-Anzeige ab.
 
 ### Neu in 0.910.0
 
