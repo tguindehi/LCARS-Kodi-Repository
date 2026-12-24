@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.1) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.3) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -12,9 +12,9 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
 
-## 0.999.1
+## 0.999.3
 
-Cardassian Classic shows gold arrows when more Home shortcuts are available. A gold spoke marks the parent while the focused key keeps its bright rim. In Videos, open Add-ons and choose LCARS Database from View Options to see icons and add-on details.
+Cardassian Classic waits for the video window to draw before releasing the Home animation. Saved views keep their layout. Back from System folds the Settings keys into the hub and opens the Home keys in reverse order.
 
 ## 0.910.0
 
@@ -329,9 +329,9 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 
 ![Optional components on first start](components-en.png)
 
-### Neu in 0.999.1
+### Neu in 0.999.3
 
-Goldene Pfeile zeigen in der klassischen cardassianischen Konsole weitere Kurzbefehle an. Eine goldene Speiche markiert die übergeordnete Kategorie. Nur die aktive Taste leuchtet am Rand. Unter Videos und Add-ons zeigt die LCARS-Datenbank Symbole und Details zu den Erweiterungen.
+Die klassische cardassianische Konsole wartet auf die Anzeige des Videofensters, bevor die Animation startet. Gespeicherte Ansichten bleiben erhalten. Beim Zurückgehen aus System klappen die Tasten der Einstellungen zur Mitte und die Tasten des Hauptmenüs in umgekehrter Reihenfolge wieder auf.
 
 ### Neu in 0.910.0
 
