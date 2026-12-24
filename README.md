@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.3) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.4) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -12,9 +12,9 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
 
-## 0.999.3
+## 0.999.4
 
-Cardassian Classic waits for the video window to draw before releasing the Home animation. Saved views keep their layout. Back from System folds the Settings keys into the hub and opens the Home keys in reverse order.
+Federation Classic reshapes the console as you move between Home, Movies and Settings. Add-ons and Favourites now share a list with a detail panel and a page counter.
 
 ## 0.910.0
 
@@ -329,9 +329,9 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 
 ![Optional components on first start](components-en.png)
 
-### Neu in 0.999.3
+### Neu in 0.999.4
 
-Die klassische cardassianische Konsole wartet auf die Anzeige des Videofensters, bevor die Animation startet. Gespeicherte Ansichten bleiben erhalten. Beim Zurückgehen aus System klappen die Tasten der Einstellungen zur Mitte und die Tasten des Hauptmenüs in umgekehrter Reihenfolge wieder auf.
+In der klassischen Föderationsansicht passen sich die Konsolenelemente beim Wechsel zwischen Hauptmenü, Filmen und Einstellungen an. Add-ons und Favoriten zeigen eine Liste mit Detailbereich und Seitenzähler.
 
 ### Neu in 0.910.0
 
