@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.6) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.8) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -12,9 +12,13 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
 
-## 0.999.6
+## 0.999.8
 
-In Federation Classic, the selected row follows the library frame. Add-ons and Favourites expand from Home and fold back on return. Settings keeps the key labels at their normal width as the keys change size.
+A stream menu with no alternatives now offers Cancel. Press OK or Back to return to the playback controls. Video, audio and subtitle settings return sooner after you close an adjustment slider.
+
+## 0.999.7
+
+Classic Home waits for the moving frame before revealing artwork and recently added items. Moving straight to the shelf shows the selection immediately. In Federation Classic the poster and description appear as the library frame settles.
 
 ## 0.910.0
 
@@ -329,9 +333,13 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 
 ![Optional components on first start](components-en.png)
 
-### Neu in 0.999.6
+### Neu in 0.999.8
 
-In der klassischen Föderationsansicht folgt die markierte Zeile dem Rahmen der Bibliothek. Add-ons und Favoriten klappen vom Hauptmenü aus auf und beim Zurückkehren wieder zu. In den Einstellungen behalten die Beschriftungen ihre Breite, während sich die Tastengröße ändert.
+Wenn keine andere Spur zur Auswahl steht, bietet das Menü jetzt „Abbrechen“ an. Mit OK oder Zurück gelangen Sie zur Wiedergabesteuerung. Nach dem Schließen eines Schiebereglers erscheinen die Video-, Audio- und Untertiteleinstellungen schneller wieder.
+
+### Neu in 0.999.7
+
+Im klassischen Hauptmenü erscheinen Grafiken und zuletzt hinzugefügte Medien, sobald der Rahmen steht. Beim direkten Wechsel zur Medienleiste ist die Auswahl sofort sichtbar. In der klassischen Föderationsansicht erscheinen Poster und Beschreibung am Ende der Rahmenbewegung.
 
 ### Neu in 0.910.0
 
