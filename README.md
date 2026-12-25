@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.5) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.6) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -12,9 +12,9 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
 
-## 0.999.5
+## 0.999.6
 
-In Federation Classic, the console waits for the library view to draw before moving. The last three Home keys now fold into Settings and unfold on return. Linux instruments show a single CPU average and hardware temperatures in Celsius.
+In Federation Classic, the selected row follows the library frame. Add-ons and Favourites expand from Home and fold back on return. Settings keeps the key labels at their normal width as the keys change size.
 
 ## 0.910.0
 
@@ -329,9 +329,9 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 
 ![Optional components on first start](components-en.png)
 
-### Neu in 0.999.5
+### Neu in 0.999.6
 
-In der klassischen Föderationsansicht wartet die Konsole auf die Anzeige der Bibliothek, bevor die Animation beginnt. Die letzten drei Tasten des Hauptmenüs klappen beim Öffnen der Einstellungen ein und beim Zurückkehren wieder aus. Unter Linux zeigen die Instrumente die mittlere CPU-Auslastung und die Hardwaretemperaturen in Grad Celsius.
+In der klassischen Föderationsansicht folgt die markierte Zeile dem Rahmen der Bibliothek. Add-ons und Favoriten klappen vom Hauptmenü aus auf und beim Zurückkehren wieder zu. In den Einstellungen behalten die Beschriftungen ihre Breite, während sich die Tastengröße ändert.
 
 ### Neu in 0.910.0
 
