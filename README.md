@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.11) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.12) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,10 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.12
+
+Classic Borg brings the chamber to Music and Pictures in LCARS Database view, plus Channels, Recordings and the Guide. The library opens from opposite ends. Home shows which entries are visible in each bank. Press OK during playback to see the new controls.
 
 ## 0.999.11
 
@@ -344,6 +348,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.999.12
+
+Im klassischen Borg-Design nutzen jetzt auch Musik und Bilder in der LCARS-Datenbank sowie Sender, Aufnahmen und Programmübersicht die Kammer. Die beiden Seiten der Bibliothek öffnen sich in entgegengesetzter Richtung. Auf der Startseite zeigt jede Tastengruppe ihren sichtbaren Bereich an. OK öffnet während der Wiedergabe die neuen Bedienelemente.
 
 ### Neu in 0.999.11
 
