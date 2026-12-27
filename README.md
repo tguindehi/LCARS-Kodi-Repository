@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.14) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.15) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,10 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.15
+
+View Options now wraps within the menu during playback. Press Left for player controls and Right to return to the same option. Classic keeps video moving behind Pictures, Weather and system tools. Borg adds moving console sections, a clearer Settings header and connected playback panels.
 
 ## 0.999.14
 
@@ -356,6 +360,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.999.15
+
+Bei laufender Wiedergabe wechseln Sie in den Ansichtsoptionen mit Auf und Ab direkt zwischen dem ersten und letzten Eintrag. Links führt zur Wiedergabesteuerung, Rechts zurück zur gewählten Option. In Classic läuft das Video auch hinter Bildern, Wetter und Systemwerkzeugen weiter. Die Borg-Konsole hat neue Bewegungen, eine übersichtlichere Kopfzeile und verbundene Wiedergabefelder.
 
 ### Neu in 0.999.14
 
