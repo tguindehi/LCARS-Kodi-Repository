@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.20) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.21) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,10 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.21
+
+In Classic Borg the four lights on Home now follow the angle of their slots. Try Add-ons or System to see both pairs move out, settle and return.
 
 ## 0.999.20
 
@@ -380,6 +384,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.999.21
+
+Im klassischen Borg-Design folgen die vier Lichter auf der Startseite jetzt dem Winkel ihrer Schienen. Bei Add-ons oder System fahren beide Paare aus, halten kurz an und kehren wieder zurück.
 
 ### Neu in 0.999.20
 
