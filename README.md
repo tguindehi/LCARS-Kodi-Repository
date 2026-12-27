@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.16) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.17) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,10 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.17
+
+Classic Borg keeps the track panel with the lyrics, hides timing hints when lyrics are missing and gives long forecasts more room. Smart playlist rules and settings have clearer focus cues. TV panels show a single close button and recording hints follow the selected action.
 
 ## 0.999.16
 
@@ -364,6 +368,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.999.17
+
+Im klassischen Borg-Design bleibt die Titelanzeige beim Liedtext. Fehlt der Text, verschwinden die Hinweise zur Synchronisation. Lange Wettervorhersagen haben mehr Platz. Bei Wiedergabelisten und Einstellungen ist der Fokus deutlicher sichtbar. TV-Fenster haben nur noch eine Schaltfläche zum Schließen. Die Hinweise zu Aufnahmen passen zur gewählten Aktion.
 
 ### Neu in 0.999.16
 
