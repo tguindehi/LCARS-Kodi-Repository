@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.24) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.25) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,10 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.25
+
+Classic Klingon Home has a horizontal bank of recessed keys with centred captions. The main display sits between two instrument panels. The selected key stays in the centre while the band moves.
 
 ## 0.999.24
 
@@ -396,6 +400,10 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.999.25
+
+Die klassische klingonische Startseite hat eine horizontale Reihe eingelassener Tasten mit zentrierter Beschriftung. Zwei Instrumententafeln flankieren die Hauptanzeige. Beim Scrollen bleibt die Auswahl in der Mitte.
 
 ### Neu in 0.999.24
 
