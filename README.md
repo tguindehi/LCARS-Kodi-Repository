@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.28) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.29) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,12 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.29
+
+In Classic Klingon, menus unfold from the centre. The controls appear as the frame settles and withdraw before it folds shut. Try pressing Down from the video controls to open More.
+
+In the add-on browser and media lists, a bright outline shows where the remote is active. A softer marker keeps your place when you move to the shortcuts or scrollbar.
 
 ## 0.999.28
 
@@ -420,6 +426,12 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.999.29
+
+Im klassischen klingonischen Design klappen die Menüs von der Mitte aus auf. Die Bedienelemente erscheinen, sobald der Rahmen offen ist, und verschwinden vor dem Zuklappen. Drücke bei der Videowiedergabe OK und dann die Pfeiltaste nach unten, um weitere Funktionen zu öffnen.
+
+Im Add-on-Browser und in den Medienlisten zeigt ein heller Rahmen, wo die Fernbedienung aktiv ist. Wenn du zu den Schnellzugriffen oder zur Bildlaufleiste wechselst, bleibt die zuletzt ausgewählte Zeile dezent markiert.
 
 ### Neu in 0.999.28
 
