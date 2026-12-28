@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.26) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.27) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,12 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.27
+
+In Classic Klingon, OK during video playback opens a central Play or Pause key with 30-second skips on the left and Audio, Subtitles and Video on the right. Press Up to seek or Down for more controls, including Stop and Streams. Home has taller recessed keys and a continuous frame.
+
+In Classic library shortcut columns, press Up from the first shortcut to reach the last available row. Down from the bottom still reaches the player or the Home controls.
 
 ## 0.999.26
 
@@ -404,6 +410,12 @@ Install the skin alone or choose any combination of Starship Chirps, Stardate, T
 4. Choose **Apply selection** or **Skip**. Use **Configure skin → LCARS → System and startup → Optional components** to return. Kodi confirms downloads and changes to your active sounds and screensaver.
 
 ![Optional components on first start](components-en.png)
+
+### Neu in 0.999.27
+
+Im klassischen klingonischen Design öffnet OK während der Videowiedergabe die neue Steuerung. In der Mitte liegt Wiedergabe oder Pause. Links springst du 30 Sekunden zurück oder vor, rechts öffnest du Audio, Untertitel oder Video. Mit der Pfeiltaste nach oben erreichst du die Zeitleiste, mit der Pfeiltaste nach unten weitere Funktionen wie Stopp und die Spurauswahl. Das Hauptmenü hat höhere, eingelassene Tasten und einen durchgehenden Rahmen.
+
+In den seitlichen Kurzbefehlen der klassischen Bibliothek springst du mit der Pfeiltaste nach oben vom ersten zum letzten verfügbaren Eintrag. Von dort erreichst du mit der Pfeiltaste nach unten weiterhin die Wiedergabesteuerung oder die Systemtasten.
 
 ### Neu in 0.999.26
 
