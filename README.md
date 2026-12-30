@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.39) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.40) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,12 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.40
+
+Federation Classic now gives each era its own header curves, rail pattern and directory keys. Continuous motion keeps the header light travelling. Standby settings recognise older telemetry versions, and disabled sensors no longer supply stale temperatures.
+
+Im klassischen Föderationsdesign hat jede Epoche eigene Rundungen, Leisten und Menütasten. Bei fortlaufender Bewegung wandert das Licht weiter über die Kopfleiste. Die Standby-Einstellungen erkennen ältere Telemetrieversionen. Deaktivierte Sensoren liefern keine veralteten Temperaturwerte mehr.
 
 ## 0.999.39
 
