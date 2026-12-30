@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.43) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.44) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,12 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.44
+
+In Federation Classic, the lower frame follows the moving dividers when you return Home from Settings. The focused Full screen icon is easier to read during playback. Modern and Borg library details now use fonts supplied with the skin.
+
+In der klassischen Föderationsansicht bleibt der untere Rahmen bei der Rückkehr aus den Einstellungen mit den beweglichen Trennlinien verbunden. Das ausgewählte Vollbildsymbol ist bei der Wiedergabe besser erkennbar. Die modernen Ansichten und die Borg-Bibliothek verwenden für Details jetzt die mitgelieferten Schriften.
 
 ## 0.999.43
 
