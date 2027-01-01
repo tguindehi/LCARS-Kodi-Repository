@@ -1,6 +1,6 @@
 # LCARS for Kodi 21 and 22
 
-[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.56) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
+[Installation and repository ZIP](https://tguindehi.github.io/LCARS-Kodi-Repository/) · [Download individual packages](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/v0.999.57) · [LCARS Artwork](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/artwork-1.0.0)
 
 This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, stardate service, telemetry and screensaver are optional.
 
@@ -11,6 +11,12 @@ This is the preview channel. Install the skin on Kodi 21 and 22. The sounds, sta
 3. Open **Settings → Player → Music → Visualisation** and select the preview. To revert, select your previous visualisation.
 
 The previews are optional. The skin runs without them. On Linux, use a compatible visualisation from your distribution. [Source, licences and manual ZIPs](https://github.com/tguindehi/LCARS-Kodi-Repository/releases/tag/dx11-0.650.0)
+
+## 0.999.57
+
+Federation Classic now prepares Full screen as the console opens. On a settled screen you can select the preview or use the side menu without waiting on the button.
+
+In Federation Classic wird der Wechsel zum Vollbild bereits beim Öffnen der Konsole vorbereitet. Sobald die Ansicht bereit ist, können Sie die Vorschau oder das Seitenmenü direkt verwenden.
 
 ## 0.999.56
 
